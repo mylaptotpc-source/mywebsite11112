@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rough-disk-d12d",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "roblox-comments",
+      "database_id": "8ab1a0e7-c82b-428d-a02f-dc9a8897b880"
+    }
+  ]
+}

@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مجله فارسی روبلاکس؛ معرفی بازی‌های محبوب، دسته‌بندی، رتبه‌بندی و دیدگاه کاربران.">
+  <meta name="google-site-verification" content="_Y-hZ7py-3aCKzQKigPJGct2g3jfMsabvKrMz0crq4o" />
+  <meta name="msvalidate.01" content="E2BA2939BA0526FA98BA5607D4D57960" />
+  <meta name="theme-color" content="#101225">
+  <meta name="viewport-fit" content="cover">
+  <title>Roblox Hub | دنیای روبلاکس</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+    :root{--bg:#0b0d1b;--panel:#14172b;--panel2:#1b1f38;--text:#f7f7ff;--muted:#a9adc8;--pink:#ff4db8;--cyan:#54e5ff;--purple:#8b6cff;--line:rgba(255,255,255,.1);--green:#73f0bd}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 10% 0%,rgba(139,108,255,.18),transparent 33%),radial-gradient(ellipse at 100% 20%,rgba(255,77,184,.12),transparent 30%),var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}
+    .container{width:100%;max-width:none;margin-inline:auto;padding-inline:clamp(16px,3vw,44px)}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(11,13,27,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+    .nav-tools{display:flex;align-items:center;gap:7px;flex-shrink:0}
+    .language-select{max-width:145px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);padding:9px 10px;font:inherit;font-size:.82rem;cursor:pointer}
+    .language-select:focus{outline:2px solid var(--cyan);outline-offset:2px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:1.15rem;letter-spacing:.3px}
+    .brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--purple),var(--pink));box-shadow:0 6px 24px #8b6cff55;font-size:1.35rem}
+    .brand small{display:block;color:var(--muted);font-size:.68rem;font-weight:500;letter-spacing:0}
+    .nav-links{display:flex;gap:22px;color:var(--muted);font-size:.9rem}
+    .nav-links a:hover{color:var(--cyan)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}
+    .nav-cta,.btn-primary{background:linear-gradient(110deg,var(--purple),var(--pink));color:white;box-shadow:0 8px 26px #8b6cff35}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .hero{position:relative;overflow:hidden;padding:74px 0 62px}
+    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+    .hero:before{width:260px;height:260px;background:#8b6cff22;left:-70px;top:5px}
+    .hero:after{width:180px;height:180px;background:#ff4db822;right:4%;bottom:-60px}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:38px}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #54e5ff55;background:#54e5ff12;color:var(--cyan);border-radius:999px;padding:5px 13px;font-size:.82rem;font-weight:700}
+    h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.22;margin:18px 0 12px;font-weight:900;letter-spacing:-1.5px}
+    h1 span{background:linear-gradient(100deg,var(--cyan),#c2a8ff 48%,var(--pink));background-clip:text;-webkit-background-clip:text;color:transparent}
+    .hero p{color:var(--muted);font-size:1.04rem;max-width:640px;margin:0 0 24px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn-ghost{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+    .hero-art{min-height:285px;border:1px solid #ffffff20;border-radius:30px;background:linear-gradient(145deg,#27214e,#171a32 58%,#34203d);display:grid;place-items:center;position:relative;box-shadow:0 28px 80px #0007;overflow:hidden}
+    .hero-art:before{content:"";position:absolute;width:220px;height:220px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05}
+    .cube{position:relative;font-size:7rem;filter:drop-shadow(0 20px 22px #0008);transform:rotate(-8deg)}
+    .float-tag{position:absolute;background:#111426dd;border:1px solid #ffffff20;padding:8px 13px;border-radius:12px;font-weight:700;font-size:.86rem}
+    .tag-one{top:26px;right:22px;color:var(--cyan)}.tag-two{bottom:24px;left:22px;color:#ff9bd6}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+    .stat{background:#ffffff08;border:1px solid var(--line);border-radius:16px;padding:12px 15px}
+    .stat strong{display:block;font-size:1.35rem;color:var(--cyan)}.stat span{font-size:.8rem;color:var(--muted)}
+    section{padding:42px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+    .section-head h2{margin:0;font-size:clamp(1.55rem,3vw,2.1rem);font-weight:900}
+    .section-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+    .section-kicker{color:var(--pink);font-weight:800;font-size:.78rem}
+    .toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+    .search{flex:1;min-width:220px;position:relative}
+    .search input{width:100%;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:0 44px 0 14px;font:inherit;outline:none}
+    .search:before{content:"⌕";position:absolute;right:15px;top:3px;font-size:1.7rem;color:var(--muted)}
+    .search input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #54e5ff18}
+    .filters{display:flex;gap:8px;flex-wrap:wrap}
+    .filter{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:12px;padding:8px 13px;font:inherit;cursor:pointer}
+    .filter.active,.filter:hover{background:#8b6cff25;border-color:#8b6cff;color:white}
+    .games-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .minigames-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:720px;margin-inline:auto}
+    .mini-card{aspect-ratio:1;border-radius:22px;border:1px solid var(--line);background:linear-gradient(160deg,#1b1f38,#121528);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;cursor:pointer;transition:.22s;text-align:center;position:relative;overflow:hidden}
+    .mini-card:hover{transform:translateY(-6px) scale(1.03);border-color:#8b6cff88;box-shadow:0 18px 40px #0006}
+    .mini-card:active{transform:scale(.97)}
+    .mini-icon{font-size:2.8rem;filter:drop-shadow(0 8px 12px #0006);line-height:1}
+    .mini-card h3{margin:0;font-size:1rem;font-weight:800}
+    .mini-card p{margin:0;font-size:.75rem;color:var(--muted);line-height:1.4}
+    .mini-badge{position:absolute;top:12px;right:12px;font-size:.68rem;font-weight:800;background:#8b6cff33;color:#c2a8ff;border:1px solid #8b6cff55;border-radius:8px;padding:3px 8px}
+    .mini-overlay{position:fixed;inset:0;z-index:100;background:rgba(5,7,18,.92);backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:20px}
+    .mini-overlay.open{display:flex}
+    .mini-panel{width:min(420px,100%);background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 30px 80px #000a;position:relative}
+    .mini-panel h3{margin:0 0 6px;font-size:1.25rem}
+    .mini-panel .mini-desc{color:var(--muted);font-size:.88rem;margin:0 0 16px}
+    .mini-close{position:absolute;top:14px;left:14px;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:1.2rem;cursor:pointer;display:grid;place-items:center}
+    .mini-close:hover{border-color:var(--pink);color:var(--pink)}
+    .mini-canvas-wrap{background:#0a0c18;border-radius:16px;border:1px solid var(--line);overflow:hidden;margin-bottom:14px}
+    .mini-canvas-wrap canvas{display:block;width:100%;height:auto;touch-action:none}
+    .mini-score{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;color:var(--muted);margin-bottom:12px}
+    .mini-score strong{color:var(--cyan)}
+    .mini-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .mini-actions .btn{flex:1;min-width:120px}
+    .game-card{background:linear-gradient(160deg,#1b1f38,#121528);border:1px solid var(--line);border-radius:20px;padding:16px;min-width:0;transition:.22s;position:relative;overflow:hidden}
+    .game-card:hover{transform:translateY(-5px);border-color:#8b6cff88;box-shadow:0 16px 38px #0005}
+    .card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .rank{font-size:.76rem;font-weight:800;color:#101225;background:linear-gradient(100deg,var(--cyan),#a1f2ff);border-radius:8px;padding:3px 9px}
+    .rank.popular{background:#ff4db822;color:#ff9bd6;border:1px solid #ff4db855}
+    .game-icon{height:112px;margin:13px 0;border-radius:16px;display:grid;place-items:center;font-size:3.8rem;background:radial-gradient(circle at 30% 20%,#ffffff22,transparent 35%),linear-gradient(135deg,var(--tone1),var(--tone2));border:1px solid #ffffff18;overflow:hidden}
+    .game-icon img{width:100%;height:100%;object-fit:cover;border-radius:15px;display:block}
+    .game-card h3{font-size:1.1rem;margin:0 0 4px;line-height:1.5}
+    .genre{font-size:.75rem;color:var(--cyan);font-weight:700}
+    .game-card p{color:var(--muted);font-size:.84rem;min-height:54px;margin:10px 0 14px}
+    .card-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .studio{font-size:.7rem;color:#9298b8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .play{font-size:.78rem;font-weight:800;color:white;background:#ffffff12;border:1px solid #ffffff1b;border-radius:10px;padding:7px 10px;white-space:nowrap}
+    .play:hover{background:var(--purple)}
+    .rating-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 4px}
+    .stars{display:inline-flex;gap:2px;font-size:.95rem;letter-spacing:1px;color:#ffcb78}
+    .stars .dim{opacity:.28}
+    .rating-meta{font-size:.72rem;color:var(--muted)}
+    .review-btn{font-size:.72rem;font-weight:700;color:var(--cyan);background:transparent;border:1px solid #54e5ff44;border-radius:8px;padding:4px 9px;cursor:pointer}
+    .review-btn:hover{background:#54e5ff18}
+    .review-overlay{position:fixed;inset:0;z-index:110;background:rgba(5,7,18,.92);backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:18px}
+    .review-overlay.open{display:flex}
+    .review-panel{width:min(480px,100%);max-height:min(88vh,720px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 30px 80px #000a;position:relative}
+    .review-panel h3{margin:0 0 4px;font-size:1.2rem}
+    .review-game-name{color:var(--cyan);font-size:.88rem;margin:0 0 14px}
+    .star-pick{display:flex;gap:6px;margin:0 0 12px}
+    .star-pick button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:#ffcb78;font-size:1.15rem;cursor:pointer}
+    .star-pick button.active,.star-pick button:hover{background:#ffcb7822;border-color:#ffcb78}
+    .review-list{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+    .review-item{padding:12px 0;border-bottom:1px solid var(--line)}
+    .review-item:last-child{border-bottom:0}
+    .review-item-meta{display:flex;justify-content:space-between;gap:10px;font-size:.75rem;color:var(--muted);margin-bottom:4px}
+    .review-item-stars{color:#ffcb78}
+    .review-empty{color:var(--muted);font-size:.88rem;padding:10px 0}
+    .news-banner{position:relative;border-radius:22px;overflow:hidden;min-height:320px;border:1px solid var(--line);background:linear-gradient(160deg,#1b1f38,#121528);display:flex;align-items:flex-end}
+    .news-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .news-banner-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,22,.92) 10%,rgba(8,10,22,.55) 55%,rgba(8,10,22,.2) 100%)}
+    .news-banner-content{position:relative;z-index:1;padding:28px;max-width:620px}
+    .news-kicker{color:var(--pink);font-weight:800;font-size:.75rem;margin-bottom:8px}
+    .news-banner h3{margin:0 0 10px;font-size:clamp(1.4rem,3vw,2rem);line-height:1.35}
+    .news-banner p{margin:0;color:#d7daf0;font-size:.95rem;line-height:1.7}
+    .news-meta{margin-top:14px;font-size:.78rem;color:#a9adc8}
+    .news-squares{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;align-items:stretch}
+    .news-sq{width:110px;aspect-ratio:1;border-radius:18px;border:1px solid var(--line);background:var(--panel);padding:10px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;transition:.2s;overflow:hidden;position:relative;text-align:right}
+    .news-sq:hover{transform:translateY(-4px);border-color:#8b6cff88;box-shadow:0 12px 28px #0005}
+    .news-sq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+    .news-sq span{position:relative;z-index:1;font-size:.72rem;font-weight:800;line-height:1.35}
+    .news-sq.add{align-items:center;justify-content:center;text-align:center;border-style:dashed;color:var(--cyan)}
+    .news-sq.add strong{font-size:1.8rem;line-height:1}
+    .news-empty-banner{padding:28px;color:var(--muted)}
+    .news-overlay{position:fixed;inset:0;z-index:120;background:rgba(5,7,18,.92);backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:18px}
+    .news-overlay.open{display:flex}
+    .news-panel{width:min(460px,100%);background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 30px 80px #000a;position:relative}
+    .news-panel h3{margin:0 0 12px}
+    @media(max-width:680px){.news-banner{min-height:260px}.news-sq{width:96px}}
+    .empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);background:var(--panel);border-radius:18px}
+    .note{color:var(--muted);font-size:.8rem;margin-top:16px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .info-box{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
+    .info-box h3{margin:0 0 8px;font-size:1.12rem}.info-box p{color:var(--muted);margin:0;font-size:.9rem}
+    .info-icon{font-size:1.8rem;margin-bottom:7px}
+    .comments-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}
+    .comment-form,.comment-list{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
+    .comment-form h3,.comment-list h3{margin:0 0 14px}
+    .field{display:block;margin-bottom:12px}.field span{display:block;color:var(--muted);font-size:.82rem;margin-bottom:5px}
+    .field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;background:#0d1020;color:var(--text);padding:11px 13px;font:inherit;outline:none}
+    .field textarea{min-height:110px;resize:vertical}
+    .field input:focus,.field textarea:focus{border-color:var(--cyan)}
+    .comment-tip{color:#ffcb78;font-size:.76rem;margin:10px 0 0}
+    .comment-item{padding:13px 0;border-bottom:1px solid var(--line)}.comment-item:last-child{border-bottom:0}
+    .comment-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.75rem;margin-bottom:5px}
+    .comment-message{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem}
+    .no-comments{color:var(--muted);font-size:.88rem;padding:16px 0}
+    footer{margin-top:42px;border-top:1px solid var(--line);padding:25px 0 34px;color:var(--muted);font-size:.82rem}
+    .footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center}
+    .author{color:white;font-weight:800}.footer-links{display:flex;gap:15px;flex-wrap:wrap}.footer-links a:hover{color:var(--cyan)}
+    @media(max-width:900px){.games-grid{grid-template-columns:repeat(3,1fr)}.hero-grid{grid-template-columns:1fr .75fr}.cube{font-size:5.5rem}}
+    @media(max-width:680px){.nav-links{display:none}.nav{gap:8px}.nav-cta{padding:8px 9px;font-size:.72rem}.language-select{max-width:108px;padding:7px 4px;font-size:.72rem}.hero{padding:48px 0 36px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:190px}.cube{font-size:4.7rem}.stats{gap:8px}.stat{padding:9px}.stat strong{font-size:1.1rem}.games-grid{grid-template-columns:repeat(2,1fr)}.minigames-grid{grid-template-columns:1fr;max-width:280px}.about-grid,.comments-wrap{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+    @media(max-width:390px){.games-grid{grid-template-columns:1fr}.game-icon{height:130px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">▣</span><span>ROBLOX HUB<small>راهنمای فارسی دنیای روبلاکس</small></span></a>
+      <nav class="nav-links" aria-label="ناوبری اصلی">
+        <a href="#games">بازی‌ها</a><a href="#news">روزنامه</a><a href="#minigames">مینی‌گیم</a><a href="#about">درباره روبلاکس</a><a href="#comments">دیدگاه‌ها</a><a href="#contact">تماس با ما</a>
+      </nav>
+      <div class="nav-tools">
+        <span aria-hidden="true">🌐</span>
+        <select id="languageSelect" class="language-select" aria-label="انتخاب زبان">
+          <option value="fa">🇮🇷 فارسی</option><option value="en">🇬🇧 English</option>
+          <option value="de">🇩🇪 Deutsch</option><option value="fr">🇫🇷 Français</option>
+          <option value="es">🇪🇸 Español</option>
+        </select>
+      </div>
+      <a class="nav-cta" href="https://www.roblox.com/charts" target="_blank" rel="noopener">نمودار رسمی بازی‌ها ↗</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">✦ دنیای بازی، خلاقیت و ماجراجویی</span>
+          <h1>به دنیای <span>ROBLOX</span><br>خوش اومدی!</h1>
+          <p>اینجا می‌تونی با بازی‌های محبوب روبلاکس آشنا بشی، سبک مورد علاقه‌ات رو پیدا کنی و مستقیم وارد صفحه رسمی هر بازی بشی.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#games">گشتن بین بازی‌ها ↓</a><a class="btn btn-ghost" href="https://www.roblox.com/" target="_blank" rel="noopener">ورود به Roblox ↗</a></div>
+          <div class="stats">
+            <div class="stat"><strong>۱۰+</strong><span>بازی منتخب</span></div>
+            <div class="stat"><strong>۶</strong><span>دسته‌بندی اصلی</span></div>
+            <div class="stat"><strong>۱۰۰٪</strong><span>لینک مستقیم بازی‌ها</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="تصویر تزئینی روبلاکس"><span class="float-tag tag-one">🎮 GAME ZONE</span><div class="cube">🧊</div><span class="float-tag tag-two">⭐ PLAY • CREATE • EXPLORE</span></div>
+      </div>
+    </section>
+
+    <section id="games">
+      <div class="container">
+        <div class="section-head"><div><div class="section-kicker">DISCOVER EXPERIENCES</div><h2>بازی‌های معروف روبلاکس</h2><p>جست‌وجو کن یا بر اساس سبک بازی فیلتر کن.</p></div></div>
+        <div class="toolbar">
+          <label class="search"><input id="searchInput" type="search" placeholder="اسم بازی رو جست‌وجو کن..." aria-label="جست‌وجوی بازی"></label>
+          <div class="filters" id="filters">
+            <button class="filter active" data-filter="all">همه</button>
+            <button class="filter" data-filter="roleplay">نقش‌آفرینی</button>
+            <button class="filter" data-filter="collect">جمع‌آوری</button>
+            <button class="filter" data-filter="style">استایل</button>
+            <button class="filter" data-filter="obby">پارکور</button>
+            <button class="filter" data-filter="chill">آرامش‌بخش</button>
+            <button class="filter" data-filter="action">اکشن</button>
+          </div>
+        </div>
+        <div class="games-grid" id="gamesGrid" aria-live="polite"></div>
+        <p class="note">یادداشت رتبه‌بندی: شماره‌های عددی، جایگاه بازی در فهرست «Top Playing Now» هنگام تهیه این صفحه را نشان می‌دهند. برچسب «محبوب» یعنی بازی در بخش «Most Popular» دیده شده اما در این صفحه برای آن رتبهٔ عددی درج نشده است. نمودار Roblox مرتب تغییر می‌کند.</p>
+      </div>
+    </section>
+
+    <section id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">FEATURED NEWS</div>
+            <h2>خبرهای روبلاکس</h2>
+            <p>خبر ویژه بالای صفحه می‌ماند. برای ثبت خبر روی مربع کوچک بزن.</p>
+          </div>
+        </div>
+
+        <div class="news-banner" id="newsBanner">
+          <img id="newsBannerImg" alt="" hidden>
+          <div class="news-banner-shade"></div>
+          <div class="news-banner-content">
+            <div class="news-kicker">خبر ویژه</div>
+            <h3 id="newsFeaturedTitle">در حال بارگذاری...</h3>
+            <p id="newsFeaturedBody">لطفاً صبر کن.</p>
+            <div class="news-meta" id="newsFeaturedMeta"></div>
+          </div>
+        </div>
+
+        <div class="news-squares" id="newsSquares">
+          <button class="news-sq add" id="newsAddBtn" type="button" title="ثبت خبر جدید">
+            <strong>＋</strong>
+            <span>ثبت خبر</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="news-overlay" id="newsOverlay" aria-hidden="true">
+      <div class="news-panel" role="dialog" aria-modal="true">
+        <button class="mini-close" id="newsClose" type="button" aria-label="بستن">×</button>
+        <h3>ثبت خبر روبلاکس 📰</h3>
+        <form id="newsForm">
+          <label class="field"><span>عنوان خبر</span><input id="newsTitle" type="text" maxlength="80" placeholder="مثلاً آپدیت جدید Adopt Me" required></label>
+          <label class="field"><span>متن خبر</span><textarea id="newsBody" maxlength="600" placeholder="خلاصه خبر را بنویس..." required></textarea></label>
+          <div class="field"><span>عکس خبر</span>
+            <input id="newsImageFile" type="file" accept="image/*">
+            <div id="newsImagePaste" tabindex="0" role="button" aria-label="محل چسباندن عکس" style="border:2px dashed #888;border-radius:12px;padding:14px;text-align:center;cursor:pointer;margin-top:8px">فایل عکس را اینجا Paste کن (Ctrl+V) یا از دکمه انتخاب فایل استفاده کن.</div>
+            <img id="newsImagePreview" alt="پیش‌نمایش عکس خبر" hidden style="display:block;max-width:100%;max-height:180px;object-fit:contain;margin-top:10px;border-radius:10px">
+            <small class="note">می‌توانی عکس را از کامپیوتر انتخاب کنی یا خود تصویر کپی‌شده را اینجا بچسبانی.</small>
+          </div>
+          <label class="field"><span>کد انتشار</span><input id="newsCode" type="password" maxlength="32" placeholder="کد محرمانه" required></label>
+          <button class="btn btn-primary" type="submit" id="newsSubmit">انتشار خبر</button>
+          <p class="comment-tip">خبر بعد از انتشار بالای صفحه به‌صورت بنر بزرگ می‌ماند.</p>
+        </form>
+      </div>
+    </div>
+
+    <section id="minigames">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">MINI GAMES</div>
+            <h2>مینی‌گیم‌ها</h2>
+            <p>روی هر کارت بزن و سریع بازی کن!</p>
+          </div>
+        </div>
+        <div class="minigames-grid" id="minigamesGrid">
+          <button class="mini-card" data-game="eggs" type="button">
+            <span class="mini-badge">آسان</span>
+            <span class="mini-icon">🥚</span>
+            <h3>Egg Catcher</h3>
+            <p>تخم‌ها رو قبل از افتادن بگیر</p>
+          </button>
+          <button class="mini-card" data-game="reaction" type="button">
+            <span class="mini-badge">سریع</span>
+            <span class="mini-icon">⚡</span>
+            <h3>Reaction</h3>
+            <p>هر وقت سبز شد کلیک کن</p>
+          </button>
+          <button class="mini-card" data-game="memory" type="button">
+            <span class="mini-badge">فکری</span>
+            <span class="mini-icon">🧠</span>
+            <h3>Memory Match</h3>
+            <p>جفت کارت‌های شبیه رو پیدا کن</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="mini-overlay" id="miniOverlay" aria-hidden="true">
+      <div class="mini-panel" role="dialog" aria-modal="true">
+        <button class="mini-close" id="miniClose" type="button" aria-label="بستن">×</button>
+        <h3 id="miniTitle">مینی‌گیم</h3>
+        <p class="mini-desc" id="miniDesc"></p>
+        <div class="mini-score">
+          <span>امتیاز: <strong id="miniScore">0</strong></span>
+          <span>بهترین: <strong id="miniBest">0</strong></span>
+        </div>
+        <div class="mini-canvas-wrap">
+          <canvas id="miniCanvas" width="380" height="380"></canvas>
+        </div>
+        <div class="mini-actions">
+          <button class="btn btn-primary" id="miniStart" type="button">شروع</button>
+          <button class="btn btn-ghost" id="miniRestart" type="button">دوباره</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-overlay" id="reviewOverlay" aria-hidden="true">
+      <div class="review-panel" role="dialog" aria-modal="true">
+        <button class="mini-close" id="reviewClose" type="button" aria-label="بستن">×</button>
+        <h3>نظر درباره بازی</h3>
+        <p class="review-game-name" id="reviewGameName"></p>
+        <form id="reviewForm">
+          <div class="field"><span>امتیاز شما</span>
+            <div class="star-pick" id="starPick">
+              <button type="button" data-v="1">★</button>
+              <button type="button" data-v="2">★</button>
+              <button type="button" data-v="3">★</button>
+              <button type="button" data-v="4">★</button>
+              <button type="button" data-v="5">★</button>
+            </div>
+          </div>
+          <label class="field"><span>اسم نمایشی</span><input id="reviewName" type="text" maxlength="24" placeholder="مثلاً Gamer123" required></label>
+          <label class="field"><span>تعریف یا انتقاد</span><textarea id="reviewText" maxlength="400" placeholder="نظرت درباره این بازی چیه؟ تعریف کن یا انتقاد بنویس..." required></textarea></label>
+          <button class="btn btn-primary" type="submit" id="reviewSubmit">ثبت نظر</button>
+          <p class="comment-tip">لطفاً اطلاعات شخصی ننویس. نظرها برای همه قابل مشاهده‌اند.</p>
+        </form>
+        <div class="review-list">
+          <h3 style="margin:0 0 10px;font-size:1rem">نظرات دیگران <span id="reviewCount" class="genre">(۰)</span></h3>
+          <div id="reviewList"><p class="review-empty">هنوز نظری ثبت نشده.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><div><div class="section-kicker">ABOUT THE PLATFORM</div><h2>روبلاکس چیه؟</h2><p>یک پلتفرم آنلاین برای تجربه‌کردن و ساختن بازی‌ها.</p></div></div>
+        <div class="about-grid">
+          <article class="info-box"><div class="info-icon">🌐</div><h3>هزاران تجربه در یک پلتفرم</h3><p>در Roblox کاربران می‌توانند بازی‌ها و تجربه‌های ساخته‌شده توسط سازندگان مختلف را پیدا کنند؛ از نقش‌آفرینی و شبیه‌سازی تا طراحی لباس و پارکور.</p></article>
+          <article class="info-box"><div class="info-icon">🛠️</div><h3>فقط بازی‌کردن نیست</h3><p>با Roblox Studio سازندگان می‌توانند تجربه‌های سه‌بعدی خودشان را طراحی و منتشر کنند و ایده‌هایشان را با دیگران به اشتراک بگذارند.</p></article>
+          <article class="info-box"><div class="info-icon">🔎</div><h3>چطور بازی مناسب پیدا کنیم؟</h3><p>سبک بازی، توضیحات سازنده، امتیازها و رده‌بندی سنی نمایش‌داده‌شده در صفحه رسمی هر تجربه را بررسی کن.</p></article>
+          <article class="info-box"><div class="info-icon">🔐</div><h3>امنیت حساب مهمه</h3><p>رمز عبور و اطلاعات شخصی‌ات را در دیدگاه‌ها یا چت‌ها ننویس. برای ورود و خرید فقط از صفحات رسمی Roblox استفاده کن.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="comments">
+      <div class="container">
+        <div class="section-head"><div><div class="section-kicker">COMMUNITY</div><h2>نظر تو چیه؟</h2><p>بازی مورد علاقه‌ات رو معرفی کن یا درباره سایت نظر بده.</p></div></div>
+        <div class="comments-wrap">
+          <form class="comment-form" id="commentForm">
+            <h3>ثبت دیدگاه جدید ✍️</h3>
+            <label class="field"><span>اسم نمایشی</span><input id="commentName" type="text" maxlength="24" placeholder="مثلاً Gamer123" required></label>
+            <label class="field"><span>دیدگاه</span><textarea id="commentText" maxlength="500" placeholder="نظرت رو اینجا بنویس..." required></textarea></label>
+            <button class="btn btn-primary" type="submit">ثبت دیدگاه</button>
+            <p class="comment-tip">برای حفظ حریم خصوصی، نام واقعی، شماره، رمز عبور یا اطلاعات شخصی‌ات را ننویس.</p>
+          </form>
+          <div class="comment-list"><h3>دیدگاه‌ها <span id="commentCount" class="genre">(۰)</span></h3><div id="commentsList"><p class="no-comments">هنوز دیدگاهی ثبت نشده. اولین نفر باش!</p></div></div>
+        </div>
+        <p class="note">دیدگاه‌ها در پایگاه داده سایت ذخیره می‌شوند و برای همه بازدیدکنندگان قابل مشاهده‌اند.</p>
+      </div>
+    </section>
+  </main>
+
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">CONTACT</div>
+            <h2>تماس با ما</h2>
+            <p>برای ارتباط درباره سایت Roblox Hub می‌توانی با مسئول تماس سایت تماس بگیری.</p>
+          </div>
+        </div>
+        <div class="info-box">
+          <div class="info-icon">☎️</div>
+          <h3>تماس تلفنی</h3>
+          <p>این شماره با اجازه صاحب شماره برای ارتباط عمومی درباره سایت درج شده است.</p>
+          <p style="margin-top:14px">
+            <a class="btn btn-primary" href="tel:09051975644" dir="ltr">09051975644</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="privacy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">PRIVACY</div>
+            <h2>سیاست حفظ حریم خصوصی</h2>
+            <p>آخرین به‌روزرسانی: ۱۶ دسامبر ۲۰۲۶</p>
+          </div>
+        </div>
+        <div class="info-box">
+          <h3>۱. چه اطلاعاتی دریافت می‌شود؟</h3>
+          <p>برای ثبت دیدگاه، نام نمایشی و متن دیدگاه از شما دریافت می‌شود. لطفاً از نام واقعی، شماره تلفن، نشانی، رمز عبور یا هر اطلاعات حساس دیگری استفاده نکنید.</p>
+          <h3 style="margin-top:18px">۲. دیدگاه‌ها و نمایش عمومی</h3>
+          <p>دیدگاه‌های ثبت‌شده در پایگاه داده سایت ذخیره می‌شوند و نام نمایشی و متن آن‌ها برای بازدیدکنندگان سایت قابل مشاهده است. اطلاعاتی را در دیدگاه‌ها ننویسید که نمی‌خواهید عمومی شود.</p>
+          <h3 style="margin-top:18px">۳. آمار بازدید</h3>
+          <p>این سایت از Cloudflare Web Analytics برای بررسی آمار کلی بازدید و عملکرد سایت استفاده می‌کند. Cloudflare ممکن است داده‌های فنی مربوط به بازدید را طبق سیاست حفظ حریم خصوصی و شرایط سرویس خود پردازش کند.</p>
+          <h3 style="margin-top:18px">۴. کوکی‌ها و سرویس‌های دیگر</h3>
+          <p>سایت برای نمایش و عملکرد خود از سرویس میزبانی Cloudflare و پیوندهایی به وب‌سایت Roblox استفاده می‌کند. با بازکردن وب‌سایت‌های دیگر، سیاست حفظ حریم خصوصی همان سرویس‌ها اعمال می‌شود. اگر در آینده تبلیغات یا ابزارهای شخص ثالث اضافه شوند، این سیاست باید متناسب با آن‌ها به‌روزرسانی شود.</p>
+          <h3 style="margin-top:18px">۵. امنیت و نگهداری اطلاعات</h3>
+          <p>برای محافظت از سایت، از خدمات زیرساختی ارائه‌دهنده میزبانی استفاده می‌شود. با این حال، هیچ روش انتقال یا ذخیره‌سازی اینترنتی را نمی‌توان کاملاً بدون خطر دانست. اطلاعات ورود، رمز عبور یا اطلاعات پرداخت را در این سایت وارد نکنید.</p>
+          <h3 style="margin-top:18px">۶. درخواست درباره دیدگاه</h3>
+          <p>اگر درباره یک دیدگاه ثبت‌شده درخواست یا پرسشی دارید، از بخش «تماس با ما» با مسئول سایت ارتباط بگیرید. لطفاً اطلاعات حساس را از طریق دیدگاه عمومی ارسال نکنید.</p>
+          <h3 style="margin-top:18px">۷. تغییرات این سیاست</h3>
+          <p>ممکن است این متن در صورت تغییر امکانات سایت یا سرویس‌های مورد استفاده به‌روزرسانی شود. نسخه فعلی همیشه در همین صفحه منتشر خواهد شد.</p>
+          <p class="note">این متن توضیح عمومی درباره عملکرد فعلی سایت است و جایگزین مشاوره حقوقی نیست.</p>
+        </div>
+      </div>
+    </section>
+
+  <footer>
+    <div class="container footer-row">
+      <div>طراحی و نویسندگی: <span class="author">امیرمهدی فرخی</span><br><span>یک پروژه هواداری مستقل؛ وابسته به Roblox Corporation نیست.</span></div>
+      <div class="footer-links"><a href="#privacy">سیاست حفظ حریم خصوصی</a><a href="https://www.roblox.com/charts" target="_blank" rel="noopener">نمودار رسمی</a><a href="https://www.roblox.com/info" target="_blank" rel="noopener">درباره Roblox</a><a href="#home">بازگشت به بالا ↑</a></div>
+    </div>
+  </footer>
+
+
+<script>
+(() => {
+  const T = {
+    en: {
+      "راهنمای فارسی دنیای روبلاکس":"Your guide to the world of Roblox","بازی‌ها":"Games","درباره روبلاکس":"About Roblox","دیدگاه‌ها":"Comments",
+      "نمودار رسمی بازی‌ها ↗":"Official game charts ↗","✦ دنیای بازی، خلاقیت و ماجراجویی":"✦ Games, creativity and adventure",
+      "به دنیای":"Welcome to","خوش اومدی!":"!","اینجا می‌تونی با بازی‌های محبوب روبلاکس آشنا بشی، سبک مورد علاقه‌ات رو پیدا کنی و مستقیم وارد صفحه رسمی هر بازی بشی.":"Discover popular Roblox games, find your favorite genre, and visit each game's official page.",
+      "گشتن بین بازی‌ها ↓":"Explore games ↓","ورود به Roblox ↗":"Visit Roblox ↗","بازی منتخب":"Featured games","دسته‌بندی اصلی":"Main categories","لینک مستقیم بازی‌ها":"Direct game links",
+      "بازی‌های معروف روبلاکس":"Popular Roblox Games","جست‌وجو کن یا بر اساس سبک بازی فیلتر کن.":"Search or filter by genre.","اسم بازی رو جست‌وجو کن...":"Search for a game...",
+      "همه":"All","نقش‌آفرینی":"Roleplay","جمع‌آوری":"Collecting","استایل":"Style","پارکور":"Obby","آرامش‌بخش":"Chill",
+      "روبلاکس چیه؟":"What is Roblox?","یک پلتفرم آنلاین برای تجربه‌کردن و ساختن بازی‌ها.":"An online platform for playing and creating games.",
+      "هزاران تجربه در یک پلتفرم":"Thousands of experiences in one platform","فقط بازی‌کردن نیست":"More than just playing",
+      "چطور بازی مناسب پیدا کنیم؟":"How to find the right game","امنیت حساب مهمه":"Account security matters",
+      "در Roblox کاربران می‌توانند بازی‌ها و تجربه‌های ساخته‌شده توسط سازندگان مختلف را پیدا کنند؛ از نقش‌آفرینی و شبیه‌سازی تا طراحی لباس و پارکور.":"On Roblox, users can discover experiences made by creators, from roleplay and simulation to fashion and obstacle courses.",
+      "با Roblox Studio سازندگان می‌توانند تجربه‌های سه‌بعدی خودشان را طراحی و منتشر کنند و ایده‌هایشان را با دیگران به اشتراک بگذارند.":"With Roblox Studio, creators can design and publish their own 3D experiences and share their ideas.",
+      "سبک بازی، توضیحات سازنده، امتیازها و رده‌بندی سنی نمایش‌داده‌شده در صفحه رسمی هر تجربه را بررسی کن.":"Check the genre, creator description, ratings, and age guidance on each experience's official page.",
+      "رمز عبور و اطلاعات شخصی‌ات را در دیدگاه‌ها یا چت‌ها ننویس. برای ورود و خرید فقط از صفحات رسمی Roblox استفاده کن.":"Never share your password or personal information in comments or chats. Use only official Roblox pages to sign in or make purchases.",
+      "نظر تو چیه؟":"What do you think?","بازی مورد علاقه‌ات رو معرفی کن یا درباره سایت نظر بده.":"Recommend your favorite game or share feedback about the site.",
+      "ثبت دیدگاه جدید ✍️":"Post a comment ✍️","اسم نمایشی":"Display name","مثلاً Gamer123":"For example, Gamer123","دیدگاه":"Comment","نظرت رو اینجا بنویس...":"Write your comment here...",
+      "ثبت دیدگاه":"Post comment","برای حفظ حریم خصوصی، نام واقعی، شماره، رمز عبور یا اطلاعات شخصی‌ات را ننویس.":"For your privacy, do not share your real name, phone number, password, or personal information.",
+      "هنوز دیدگاهی ثبت نشده. اولین نفر باش!":"No comments yet. Be the first!","دیدگاه‌ها در پایگاه داده سایت ذخیره می‌شوند و برای همه بازدیدکنندگان قابل مشاهده‌اند.":"Comments are stored in the site's database and are visible to all visitors.",
+      "طراحی و نویسندگی:":"Designed and written by:","یک پروژه هواداری مستقل؛ وابسته به Roblox Corporation نیست.":"An independent fan project; not affiliated with Roblox Corporation.",
+      "نمودار رسمی":"Official charts","درباره Roblox":"About Roblox","بازگشت به بالا ↑":"Back to top ↑","صفحه بازی ↗":"Game page ↗",
+      "بازی‌ای با این مشخصات پیدا نشد.":"No games matched your search.","در حال دریافت دیدگاه‌ها...":"Loading comments...","در حال ثبت...":"Submitting...",
+      "جمع‌آوری و شبیه‌سازی":"Collecting & simulation","نقش‌آفرینی و زندگی شهری":"Roleplay & city life","حیوانات خانگی و نقش‌آفرینی":"Pets & roleplay",
+      "ماهیگیری و اکتشاف":"Fishing & exploration","طراحی آواتار":"Avatar creation","مد و طراحی لباس":"Fashion & design","پارکور و مانع‌گذرانی":"Obby & obstacle course",
+      "اکشن و ماجراجویی":"Action & adventure","بقا و ترس":"Survival & horror","اکشن":"Action",
+      "قدرت میوه‌های جادویی را به دست بیاور، با دشمنان مبارزه کن و قوی‌ترین بازیکن شو.":"Obtain the power of magical fruits, fight enemies, and become the strongest player.",
+      "در یک زندان ابدی گیر افتاده‌ای؛ به عنوان بازمانده یا قاتل بازی کن و زنده بمان.":"You are trapped in an eternal prison; play as a survivor or killer and stay alive.",
+      "تخم‌ها را پیدا کن، حیوانات خانگی جمع کن و مجموعه‌ات را گسترش بده.":"Find eggs, collect pets, and expand your collection.",
+      "خانه انتخاب کن، شهر را بگرد و داستان نقش‌آفرینی خودت را بساز.":"Choose a home, explore the city, and create your own roleplay story.",
+      "از حیوانات خانگی مراقبت کن، آن‌ها را جمع‌آوری کن و خانه‌ات را بساز.":"Care for pets, collect them, and build your home.",
+      "ماهی‌های متنوع پیدا کن، قایق‌سواری کن و همراه دوستانت اکتشاف کن.":"Find different fish, go boating, and explore with friends.",
+      "حیوانات خانگی مختلف جمع کن، تخم‌ها را باز کن و نقشه‌های تازه را کشف کن.":"Collect pets, hatch eggs, and discover new worlds.",
+      "ترکیب‌های مختلف لباس و اکسسوری را امتحان کن و ظاهر آواتارت را بساز.":"Try outfits and accessories to create your avatar's look.",
+      "لباس طراحی کن، در مسابقه‌های استایل شرکت کن و به ظاهرها رأی بده.":"Create outfits, join style contests, and vote on looks.",
+      "از مسیرهای مانع‌دار بالا برو و تلاش کن به بالای برج برسی.":"Climb through obstacle courses and reach the top of the tower.",
+      "محبوب":"Popular","#۱ در فهرست زنده":"#1 live ranking","#۲ در فهرست زنده":"#2 live ranking","#۴ در فهرست زنده":"#4 live ranking","#۱۰ در فهرست زنده":"#10 live ranking","#۱۱ در فهرست زنده":"#11 live ranking",
+      '#۱ در فهرست زنده':'#1 on live charts',
+      '#۲ در فهرست زنده':'#2 on live charts',
+      '#۴ در فهرست زنده':'#4 on live charts',
+      '#۱۰ در فهرست زنده':'#10 on live charts',
+      '#۱۱ در فهرست زنده':'#11 on live charts',
+      'تخم\u200cها را پیدا کن، حیوانات خانگی جمع کن و مجموعه\u200cات را گسترش بده.':'Find eggs, collect pets, and expand your collection.',
+      'خانه انتخاب کن، شهر را بگرد و داستان نقش\u200cآفرینی خودت را بساز.':'Choose a home, explore the city, and create your own roleplay story.',
+      'از حیوانات خانگی مراقبت کن، آن\u200cها را جمع\u200cآوری کن و خانه\u200cات را بساز.':'Care for pets, collect them, and build your home.',
+      'ماهی\u200cهای متنوع پیدا کن، قایق\u200cسواری کن و همراه دوستانت اکتشاف کن.':'Find different fish, go boating, and explore with friends.',
+      'حیوانات خانگی مختلف جمع کن، تخم\u200cها را باز کن و نقشه\u200cهای تازه را کشف کن.':'Collect different pets, hatch eggs, and discover new worlds.',
+      'ترکیب\u200cهای مختلف لباس و اکسسوری را امتحان کن و ظاهر آواتارت را بساز.':'Try different outfits and accessories to create your avatar look.',
+      'لباس طراحی کن، در مسابقه\u200cهای استایل شرکت کن و به ظاهرها رأی بده.':'Create outfits, join style contests, and vote on looks.',
+      'از مسیرهای مانع\u200cدار بالا برو و تلاش کن به بالای برج برسی.':'Climb through obstacle courses and try to reach the top of the tower.'
+    },
+    de: {
+      "راهنمای فارسی دنیای روبلاکس":"Dein Roblox-Guide","بازی‌ها":"Spiele","درباره روبلاکس":"Über Roblox","دیدگاه‌ها":"Kommentare","نمودار رسمی بازی‌ها ↗":"Offizielle Spiele-Charts ↗",
+      "✦ دنیای بازی، خلاقیت و ماجراجویی":"✦ Spiele, Kreativität und Abenteuer","به دنیای":"Willkommen in der Welt von","خوش اومدی!":"!","اینجا می‌تونی با بازی‌های محبوب روبلاکس آشنا بشی، سبک مورد علاقه‌ات رو پیدا کنی و مستقیم وارد صفحه رسمی هر بازی بشی.":"Entdecke beliebte Roblox-Spiele, finde dein Lieblingsgenre und besuche die offizielle Spieleseite.",
+      "گشتن بین بازی‌ها ↓":"Spiele entdecken ↓","ورود به Roblox ↗":"Zu Roblox ↗","بازی منتخب":"Ausgewählte Spiele","دسته‌بندی اصلی":"Hauptkategorien","لینک مستقیم بازی‌ها":"Direkte Spiellinks",
+      "بازی‌های معروف روبلاکس":"Beliebte Roblox-Spiele","جست‌وجو کن یا بر اساس سبک بازی فیلتر کن.":"Suche oder filtere nach Genre.","اسم بازی رو جست‌وجو کن...":"Spiel suchen...",
+      "همه":"Alle","نقش‌آفرینی":"Rollenspiel","جمع‌آوری":"Sammeln","استایل":"Style","پارکور":"Parkour","آرامش‌بخش":"Entspannt",
+      "روبلاکس چیه؟":"Was ist Roblox?","یک پلتفرم آنلاین برای تجربه‌کردن و ساختن بازی‌ها.":"Eine Online-Plattform zum Spielen und Erstellen von Spielen.",
+      "هزاران تجربه در یک پلتفرم":"Tausende Erlebnisse auf einer Plattform","فقط بازی‌کردن نیست":"Mehr als nur Spielen","چطور بازی مناسب پیدا کنیم؟":"Wie findest du das richtige Spiel?","امنیت حساب مهمه":"Kontosicherheit ist wichtig",
+      "نظر تو چیه؟":"Was meinst du?","بازی مورد علاقه‌ات رو معرفی کن یا درباره سایت نظر بده.":"Empfiehl dein Lieblingsspiel oder gib Feedback zur Website.",
+      "ثبت دیدگاه جدید ✍️":"Neuen Kommentar schreiben ✍️","اسم نمایشی":"Anzeigename","مثلاً Gamer123":"Zum Beispiel Gamer123","دیدگاه":"Kommentar","نظرت رو اینجا بنویس...":"Schreibe deinen Kommentar hier...",
+      "ثبت دیدگاه":"Kommentar senden","صفحه بازی ↗":"Spielseite ↗","بازگشت به بالا ↑":"Nach oben ↑","نمودار رسمی":"Offizielle Charts","درباره Roblox":"Über Roblox",
+      "COMMUNITY":"COMMUNITY",
+      "تماس با ما":"Kontakt",
+      "برای ارتباط درباره سایت Roblox Hub می‌توانی با مسئول تماس سایت تماس بگیری.":"Bei Fragen zu Roblox Hub kannst du die Kontaktperson der Website erreichen.",
+      "تماس تلفنی":"Telefonkontakt",
+      "این شماره با اجازه صاحب شماره برای ارتباط عمومی درباره سایت درج شده است.":"Diese Nummer wird mit Zustimmung des Inhabers für allgemeine Website-Anfragen veröffentlicht.","ABOUT THE PLATFORM":"ÜBER DIE PLATTFORM","DISCOVER EXPERIENCES":"ERLEBNISSE ENTDECKEN",
+      "بازی‌ای با این مشخصات پیدا نشد.":"Keine passenden Spiele gefunden.","هنوز دیدگاهی ثبت نشده. اولین نفر باش!":"Noch keine Kommentare. Sei der Erste!",
+      "جمع‌آوری و شبیه‌سازی":"Sammeln & Simulation","نقش‌آفرینی و زندگی شهری":"Rollenspiel & Stadtleben","حیوانات خانگی و نقش‌آفرینی":"Haustiere & Rollenspiel","ماهیگیری و اکتشاف":"Angeln & Entdecken","طراحی آواتار":"Avatar gestalten","مد و طراحی لباس":"Mode & Design","پارکور و مانع‌گذرانی":"Parkour & Hindernisse",
+      "اکشن و ماجراجویی":"Action & Abenteuer","بقا و ترس":"Überleben & Horror","اکشن":"Action",
+      "قدرت میوه‌های جادویی را به دست بیاور، با دشمنان مبارزه کن و قوی‌ترین بازیکن شو.":"Erhalte die Macht magischer Früchte, bekämpfe Feinde und werde der stärkste Spieler.",
+      "در یک زندان ابدی گیر افتاده‌ای؛ به عنوان بازمانده یا قاتل بازی کن و زنده بمان.":"Du bist in einem ewigen Gefängnis gefangen; spiele als Überlebender oder Killer und bleib am Leben.",
+      "محبوب":"Beliebt",
+      "سیاست حفظ حریم خصوصی":"Datenschutzerklärung",
+      "آخرین به\u200cروزرسانی: ۱۶ دسامبر ۲۰۲۶":"Letzte Aktualisierung: 16. Dezember 2026",
+      "۱. چه اطلاعاتی دریافت می\u200cشود؟":"1. Welche Informationen werden erfasst?",
+      "برای ثبت دیدگاه، نام نمایشی و متن دیدگاه از شما دریافت می\u200cشود. لطفاً از نام واقعی، شماره تلفن، نشانی، رمز عبور یا هر اطلاعات حساس دیگری استفاده نکنید.":"Zum Veröffentlichen eines Kommentars werden Anzeigename und Kommentartext erfasst. Verwende keine echten Namen, Telefonnummern, Adressen, Passwörter oder andere vertrauliche Angaben.",
+      "۲. دیدگاه\u200cها و نمایش عمومی":"2. Kommentare und öffentliche Sichtbarkeit",
+      "دیدگاه\u200cهای ثبت\u200cشده در پایگاه داده سایت ذخیره می\u200cشوند و نام نمایشی و متن آن\u200cها برای بازدیدکنندگان سایت قابل مشاهده است. اطلاعاتی را در دیدگاه\u200cها ننویسید که نمی\u200cخواهید عمومی شود.":"Kommentare werden in der Datenbank der Website gespeichert. Anzeigename und Text sind für Besucher sichtbar. Veröffentliche keine Informationen, die nicht öffentlich sein sollen.",
+      "۳. آمار بازدید":"3. Besucheranalyse",
+      "این سایت از Cloudflare Web Analytics برای بررسی آمار کلی بازدید و عملکرد سایت استفاده می\u200cکند. Cloudflare ممکن است داده\u200cهای فنی مربوط به بازدید را طبق سیاست حفظ حریم خصوصی و شرایط سرویس خود پردازش کند.":"Diese Website verwendet Cloudflare Web Analytics zur Auswertung allgemeiner Besuchs- und Leistungsdaten. Cloudflare kann technische Besuchsdaten gemäß den eigenen Datenschutzbestimmungen und Nutzungsbedingungen verarbeiten.",
+      "۴. کوکی\u200cها و سرویس\u200cهای دیگر":"4. Cookies und andere Dienste",
+      "سایت برای نمایش و عملکرد خود از سرویس میزبانی Cloudflare و پیوندهایی به وب\u200cسایت Roblox استفاده می\u200cکند. با بازکردن وب\u200cسایت\u200cهای دیگر، سیاست حفظ حریم خصوصی همان سرویس\u200cها اعمال می\u200cشود. اگر در آینده تبلیغات یا ابزارهای شخص ثالث اضافه شوند، این سیاست باید متناسب با آن\u200cها به\u200cروزرسانی شود.":"Die Website nutzt Cloudflare-Hosting und Links zu Roblox. Beim Besuch anderer Websites gelten deren eigene Datenschutzbestimmungen. Werden künftig Werbung oder Drittanbieter-Tools ergänzt, muss diese Erklärung entsprechend aktualisiert werden.",
+      "۵. امنیت و نگهداری اطلاعات":"5. Datensicherheit und Speicherung",
+      "برای محافظت از سایت، از خدمات زیرساختی ارائه\u200cدهنده میزبانی استفاده می\u200cشود. با این حال، هیچ روش انتقال یا ذخیره\u200cسازی اینترنتی را نمی\u200cتوان کاملاً بدون خطر دانست. اطلاعات ورود، رمز عبور یا اطلاعات پرداخت را در این سایت وارد نکنید.":"Zum Schutz der Website werden Infrastrukturleistungen des Hosting-Anbieters verwendet. Keine Übertragung oder Speicherung im Internet ist jedoch völlig risikofrei. Gib auf dieser Website keine Zugangsdaten, Passwörter oder Zahlungsinformationen ein.",
+      "۶. درخواست درباره دیدگاه":"6. Anfragen zu Kommentaren",
+      "اگر درباره یک دیدگاه ثبت\u200cشده درخواست یا پرسشی دارید، از بخش «تماس با ما» با مسئول سایت ارتباط بگیرید. لطفاً اطلاعات حساس را از طریق دیدگاه عمومی ارسال نکنید.":"Bei Fragen oder Anliegen zu einem Kommentar kontaktiere die Website-Verantwortlichen über den Kontaktbereich. Sende keine vertraulichen Daten über öffentliche Kommentare.",
+      "۷. تغییرات این سیاست":"7. Änderungen dieser Erklärung",
+      "ممکن است این متن در صورت تغییر امکانات سایت یا سرویس\u200cهای مورد استفاده به\u200cروزرسانی شود. نسخه فعلی همیشه در همین صفحه منتشر خواهد شد.":"Diese Erklärung kann bei Änderungen der Website-Funktionen oder genutzten Dienste aktualisiert werden. Die aktuelle Fassung wird auf dieser Seite veröffentlicht.",
+      "این متن توضیح عمومی درباره عملکرد فعلی سایت است و جایگزین مشاوره حقوقی نیست.":"Dieser Text ist eine allgemeine Beschreibung der aktuellen Website-Funktionen und keine Rechtsberatung.",
+"طراحی و نویسندگی:":"Design und Text:","یک پروژه هواداری مستقل؛ وابسته به Roblox Corporation نیست.":"Ein unabhängiges Fanprojekt; nicht mit Roblox Corporation verbunden.",
+      '#۱ در فهرست زنده':'#1 in den Live-Charts',
+      '#۲ در فهرست زنده':'#2 in den Live-Charts',
+      '#۴ در فهرست زنده':'#4 in den Live-Charts',
+      '#۱۰ در فهرست زنده':'#10 in den Live-Charts',
+      '#۱۱ در فهرست زنده':'#11 in den Live-Charts',
+      'تخم\u200cها را پیدا کن، حیوانات خانگی جمع کن و مجموعه\u200cات را گسترش بده.':'Finde Eier, sammle Haustiere und erweitere deine Sammlung.',
+      'خانه انتخاب کن، شهر را بگرد و داستان نقش\u200cآفرینی خودت را بساز.':'Wähle ein Zuhause, erkunde die Stadt und erschaffe deine eigene Rollenspielgeschichte.',
+      'از حیوانات خانگی مراقبت کن، آن\u200cها را جمع\u200cآوری کن و خانه\u200cات را بساز.':'Kümmere dich um Haustiere, sammle sie und baue dein Zuhause.',
+      'ماهی\u200cهای متنوع پیدا کن، قایق\u200cسواری کن و همراه دوستانت اکتشاف کن.':'Finde verschiedene Fische, fahre Boot und erkunde die Welt mit Freunden.',
+      'حیوانات خانگی مختلف جمع کن، تخم\u200cها را باز کن و نقشه\u200cهای تازه را کشف کن.':'Sammle verschiedene Haustiere, brüte Eier aus und entdecke neue Welten.',
+      'ترکیب\u200cهای مختلف لباس و اکسسوری را امتحان کن و ظاهر آواتارت را بساز.':'Probiere Outfits und Accessoires aus und gestalte deinen Avatar.',
+      'لباس طراحی کن، در مسابقه\u200cهای استایل شرکت کن و به ظاهرها رأی بده.':'Entwirf Outfits, nimm an Style-Wettbewerben teil und stimme ab.',
+      'از مسیرهای مانع\u200cدار بالا برو و تلاش کن به بالای برج برسی.':'Überwinde Hindernisparcours und versuche, den Turm zu erklimmen.'
+    },
+    fr: {
+      "راهنمای فارسی دنیای روبلاکس":"Ton guide Roblox","بازی‌ها":"Jeux","درباره روبلاکس":"À propos de Roblox","دیدگاه‌ها":"Commentaires","نمودار رسمی بازی‌ها ↗":"Classement officiel des jeux ↗",
+      "✦ دنیای بازی، خلاقیت و ماجراجویی":"✦ Jeux, créativité et aventure","به دنیای":"Bienvenue dans l'univers","خوش اومدی!":" !","اینجا می‌تونی با بازی‌های محبوب روبلاکس آشنا بشی، سبک مورد علاقه‌ات رو پیدا کنی و مستقیم وارد صفحه رسمی هر بازی بشی.":"Découvre les jeux Roblox populaires, trouve ton genre préféré et visite la page officielle de chaque jeu.",
+      "گشتن بین بازی‌ها ↓":"Explorer les jeux ↓","ورود به Roblox ↗":"Visiter Roblox ↗","بازی منتخب":"Jeux sélectionnés","دسته‌بندی اصلی":"Catégories principales","لینک مستقیم بازی‌ها":"Liens directs",
+      "بازی‌های معروف روبلاکس":"Jeux Roblox populaires","جست‌وجو کن یا بر اساس سبک بازی فیلتر کن.":"Recherche ou filtre par genre.","اسم بازی رو جست‌وجو کن...":"Rechercher un jeu...",
+      "همه":"Tous","نقش‌آفرینی":"Jeu de rôle","جمع‌آوری":"Collection","استایل":"Style","پارکور":"Parkour","آرامش‌بخش":"Détente",
+      "روبلاکس چیه؟":"Qu'est-ce que Roblox ?","یک پلتفرم آنلاین برای تجربه‌کردن و ساختن بازی‌ها.":"Une plateforme en ligne pour jouer et créer des jeux.",
+      "هزاران تجربه در یک پلتفرم":"Des milliers d'expériences sur une plateforme","فقط بازی‌کردن نیست":"Bien plus que jouer","چطور بازی مناسب پیدا کنیم؟":"Comment trouver le bon jeu ?","امنیت حساب مهمه":"La sécurité du compte est importante",
+      "نظر تو چیه؟":"Qu'en penses-tu ?","بازی مورد علاقه‌ات رو معرفی کن یا درباره سایت نظر بده.":"Présente ton jeu préféré ou donne ton avis sur le site.",
+      "ثبت دیدگاه جدید ✍️":"Publier un commentaire ✍️","اسم نمایشی":"Nom affiché","مثلاً Gamer123":"Par exemple, Gamer123","دیدگاه":"Commentaire","نظرت رو اینجا بنویس...":"Écris ton commentaire ici...",
+      "ثبت دیدگاه":"Publier","صفحه بازی ↗":"Page du jeu ↗","بازگشت به بالا ↑":"Retour en haut ↑","نمودار رسمی":"Classement officiel","درباره Roblox":"À propos de Roblox",
+      "COMMUNITY":"COMMUNAUTÉ",
+      "سیاست حفظ حریم خصوصی":"Politique de confidentialité",
+      "آخرین به\u200cروزرسانی: ۱۶ دسامبر ۲۰۲۶":"Dernière mise à jour : 16 décembre 2026",
+      "۱. چه اطلاعاتی دریافت می\u200cشود؟":"1. Quelles informations sont collectées ?",
+      "برای ثبت دیدگاه، نام نمایشی و متن دیدگاه از شما دریافت می\u200cشود. لطفاً از نام واقعی، شماره تلفن، نشانی، رمز عبور یا هر اطلاعات حساس دیگری استفاده نکنید.":"Pour publier un commentaire, le site recueille un nom d’affichage et le texte du commentaire. N’utilisez pas votre vrai nom, numéro de téléphone, adresse, mot de passe ou autres données sensibles.",
+      "۲. دیدگاه\u200cها و نمایش عمومی":"2. Commentaires et visibilité publique",
+      "دیدگاه\u200cهای ثبت\u200cشده در پایگاه داده سایت ذخیره می\u200cشوند و نام نمایشی و متن آن\u200cها برای بازدیدکنندگان سایت قابل مشاهده است. اطلاعاتی را در دیدگاه\u200cها ننویسید که نمی\u200cخواهید عمومی شود.":"Les commentaires sont enregistrés dans la base de données du site. Le nom affiché et le texte sont visibles par les visiteurs. Ne publiez rien que vous ne souhaitez pas rendre public.",
+      "۳. آمار بازدید":"3. Analyse de fréquentation",
+      "این سایت از Cloudflare Web Analytics برای بررسی آمار کلی بازدید و عملکرد سایت استفاده می\u200cکند. Cloudflare ممکن است داده\u200cهای فنی مربوط به بازدید را طبق سیاست حفظ حریم خصوصی و شرایط سرویس خود پردازش کند.":"Ce site utilise Cloudflare Web Analytics pour examiner les statistiques générales de fréquentation et les performances. Cloudflare peut traiter des données techniques de visite conformément à sa politique de confidentialité et à ses conditions.",
+      "۴. کوکی\u200cها و سرویس\u200cهای دیگر":"4. Cookies et autres services",
+      "سایت برای نمایش و عملکرد خود از سرویس میزبانی Cloudflare و پیوندهایی به وب\u200cسایت Roblox استفاده می\u200cکند. با بازکردن وب\u200cسایت\u200cهای دیگر، سیاست حفظ حریم خصوصی همان سرویس\u200cها اعمال می\u200cشود. اگر در آینده تبلیغات یا ابزارهای شخص ثالث اضافه شوند، این سیاست باید متناسب با آن\u200cها به\u200cروزرسانی شود.":"Le site utilise l’hébergement Cloudflare et contient des liens vers Roblox. Lorsque vous consultez d’autres sites, leurs propres politiques de confidentialité s’appliquent. Si des publicités ou outils tiers sont ajoutés, cette politique devra être mise à jour.",
+      "۵. امنیت و نگهداری اطلاعات":"5. Sécurité et conservation des données",
+      "برای محافظت از سایت، از خدمات زیرساختی ارائه\u200cدهنده میزبانی استفاده می\u200cشود. با این حال، هیچ روش انتقال یا ذخیره\u200cسازی اینترنتی را نمی\u200cتوان کاملاً بدون خطر دانست. اطلاعات ورود، رمز عبور یا اطلاعات پرداخت را در این سایت وارد نکنید.":"Le site utilise les services d’infrastructure de son hébergeur. Toutefois, aucune transmission ni conservation sur Internet n’est totalement sans risque. Ne saisissez pas d’identifiants, de mots de passe ou d’informations de paiement sur ce site.",
+      "۶. درخواست درباره دیدگاه":"6. Demandes concernant les commentaires",
+      "اگر درباره یک دیدگاه ثبت\u200cشده درخواست یا پرسشی دارید، از بخش «تماس با ما» با مسئول سایت ارتباط بگیرید. لطفاً اطلاعات حساس را از طریق دیدگاه عمومی ارسال نکنید.":"Pour toute question concernant un commentaire, contactez le responsable du site via la rubrique Contact. N’envoyez pas de données sensibles dans les commentaires publics.",
+      "۷. تغییرات این سیاست":"7. Modifications de cette politique",
+      "ممکن است این متن در صورت تغییر امکانات سایت یا سرویس\u200cهای مورد استفاده به\u200cروزرسانی شود. نسخه فعلی همیشه در همین صفحه منتشر خواهد شد.":"Cette politique peut être mise à jour si les fonctionnalités ou les services du site changent. La version actuelle sera publiée sur cette page.",
+      "این متن توضیح عمومی درباره عملکرد فعلی سایت است و جایگزین مشاوره حقوقی نیست.":"Ce texte décrit généralement le fonctionnement actuel du site et ne constitue pas un conseil juridique.",
+
+      "تماس با ما":"Contact",
+      "برای ارتباط درباره سایت Roblox Hub می‌توانی با مسئول تماس سایت تماس بگیری.":"Pour toute question sur Roblox Hub, contactez la personne responsable du site.",
+      "تماس تلفنی":"Contact téléphonique",
+      "این شماره با اجازه صاحب شماره برای ارتباط عمومی درباره سایت درج شده است.":"Ce numéro est publié avec l’accord de son titulaire pour les demandes générales concernant le site.","ABOUT THE PLATFORM":"À PROPOS DE LA PLATEFORME","DISCOVER EXPERIENCES":"DÉCOUVRIR",
+      "بازی‌ای با این مشخصات پیدا نشد.":"Aucun jeu correspondant trouvé.","هنوز دیدگاهی ثبت نشده. اولین نفر باش!":"Aucun commentaire. Soyez le premier !",
+      "جمع‌آوری و شبیه‌سازی":"Collection et simulation","نقش‌آفرینی و زندگی شهری":"Jeu de rôle et vie urbaine","حیوانات خانگی و نقش‌آفرینی":"Animaux et jeu de rôle","ماهیگیری و اکتشاف":"Pêche et exploration","طراحی آواتار":"Création d'avatar","مد و طراحی لباس":"Mode et création de tenues","پارکور و مانع‌گذرانی":"Parkour et obstacles",
+      "اکشن و ماجراجویی":"Action et aventure","بقا و ترس":"Survie et horreur","اکشن":"Action",
+      "قدرت میوه‌های جادویی را به دست بیاور، با دشمنان مبارزه کن و قوی‌ترین بازیکن شو.":"Obtiens le pouvoir des fruits magiques, combats tes ennemis et deviens le joueur le plus fort.",
+      "در یک زندان ابدی گیر افتاده‌ای؛ به عنوان بازمانده یا قاتل بازی کن و زنده بمان.":"Tu es piégé dans une prison éternelle ; joue en tant que survivant ou tueur et reste en vie.",
+      "محبوب":"Populaire","طراحی و نویسندگی:":"Conception et rédaction :","یک پروژه هواداری مستقل؛ وابسته به Roblox Corporation نیست.":"Projet de fans indépendant, non affilié à Roblox Corporation.",
+      '#۱ در فهرست زنده':'N°1 des classements',
+      '#۲ در فهرست زنده':'N°2 des classements',
+      '#۴ در فهرست زنده':'N°4 des classements',
+      '#۱۰ در فهرست زنده':'N°10 des classements',
+      '#۱۱ در فهرست زنده':'N°11 des classements',
+      'تخم\u200cها را پیدا کن، حیوانات خانگی جمع کن و مجموعه\u200cات را گسترش بده.':'Trouve des œufs, collectionne des animaux et agrandis ta collection.',
+      'خانه انتخاب کن، شهر را بگرد و داستان نقش\u200cآفرینی خودت را بساز.':'Choisis une maison, explore la ville et crée ton histoire de jeu de rôle.',
+      'از حیوانات خانگی مراقبت کن، آن\u200cها را جمع\u200cآوری کن و خانه\u200cات را بساز.':'Prends soin des animaux, collectionne-les et construis ta maison.',
+      'ماهی\u200cهای متنوع پیدا کن، قایق\u200cسواری کن و همراه دوستانت اکتشاف کن.':'Trouve différents poissons, navigue et explore avec tes amis.',
+      'حیوانات خانگی مختلف جمع کن، تخم\u200cها را باز کن و نقشه\u200cهای تازه را کشف کن.':'Collectionne des animaux, fais éclore des œufs et découvre de nouveaux mondes.',
+      'ترکیب\u200cهای مختلف لباس و اکسسوری را امتحان کن و ظاهر آواتارت را بساز.':'Essaie des tenues et accessoires pour créer le style de ton avatar.',
+      'لباس طراحی کن، در مسابقه\u200cهای استایل شرکت کن و به ظاهرها رأی بده.':'Crée des tenues, participe à des concours de style et vote.',
+      'از مسیرهای مانع\u200cدار بالا برو و تلاش کن به بالای برج برسی.':'Franchis les obstacles et essaie d’atteindre le sommet de la tour.'
+    },
+    es: {
+      "راهنمای فارسی دنیای روبلاکس":"Tu guía de Roblox","بازی‌ها":"Juegos","درباره روبلاکس":"Acerca de Roblox","دیدگاه‌ها":"Comentarios","نمودار رسمی بازی‌ها ↗":"Listas oficiales de juegos ↗",
+      "✦ دنیای بازی، خلاقیت و ماجراجویی":"✦ Juegos, creatividad y aventura","به دنیای":"Bienvenido al mundo de","خوش اومدی!":"!","اینجا می‌تونی با بازی‌های محبوب روبلاکس آشنا بشی، سبک مورد علاقه‌ات رو پیدا کنی و مستقیم وارد صفحه رسمی هر بازی بشی.":"Descubre juegos populares de Roblox, encuentra tu género favorito y visita la página oficial de cada juego.",
+      "گشتن بین بازی‌ها ↓":"Explorar juegos ↓","ورود به Roblox ↗":"Ir a Roblox ↗","بازی منتخب":"Juegos destacados","دسته‌بندی اصلی":"Categorías principales","لینک مستقیم بازی‌ها":"Enlaces directos",
+      "بازی‌های معروف روبلاکس":"Juegos populares de Roblox","جست‌وجو کن یا بر اساس سبک بازی فیلتر کن.":"Busca o filtra por género.","اسم بازی رو جست‌وجو کن...":"Buscar un juego...",
+      "همه":"Todos","نقش‌آفرینی":"Rol","جمع‌آوری":"Colección","استایل":"Estilo","پارکور":"Parkour","آرامش‌بخش":"Tranquilo",
+      "روبلاکس چیه؟":"¿Qué es Roblox?","یک پلتفرم آنلاین برای تجربه‌کردن و ساختن بازی‌ها.":"Una plataforma en línea para jugar y crear juegos.",
+      "هزاران تجربه در یک پلتفرم":"Miles de experiencias en una plataforma","فقط بازی‌کردن نیست":"Mucho más que jugar","چطور بازی مناسب پیدا کنیم؟":"¿Cómo encontrar el juego adecuado?","امنیت حساب مهمه":"La seguridad de la cuenta importa",
+      "نظر تو چیه؟":"¿Qué opinas?","بازی مورد علاقه‌ات رو معرفی کن یا درباره سایت نظر بده.":"Recomienda tu juego favorito o comparte tu opinión sobre el sitio.",
+      "ثبت دیدگاه جدید ✍️":"Publicar un comentario ✍️","اسم نمایشی":"Nombre visible","مثلاً Gamer123":"Por ejemplo, Gamer123","دیدگاه":"Comentario","نظرت رو اینجا بنویس...":"Escribe tu comentario aquí...",
+      "ثبت دیدگاه":"Publicar comentario","صفحه بازی ↗":"Página del juego ↗","بازگشت به بالا ↑":"Volver arriba ↑","نمودار رسمی":"Listas oficiales","درباره Roblox":"Acerca de Roblox",
+      "COMMUNITY":"COMUNIDAD",
+      "سیاست حفظ حریم خصوصی":"Política de privacidad",
+      "آخرین به\u200cروزرسانی: ۱۶ دسامبر ۲۰۲۶":"Última actualización: 16 de diciembre de 2026",
+      "۱. چه اطلاعاتی دریافت می\u200cشود؟":"1. ¿Qué información se recopila?",
+      "برای ثبت دیدگاه، نام نمایشی و متن دیدگاه از شما دریافت می\u200cشود. لطفاً از نام واقعی، شماره تلفن، نشانی، رمز عبور یا هر اطلاعات حساس دیگری استفاده نکنید.":"Para publicar un comentario, el sitio recopila un nombre visible y el texto del comentario. No uses tu nombre real, teléfono, dirección, contraseña ni otros datos sensibles.",
+      "۲. دیدگاه\u200cها و نمایش عمومی":"2. Comentarios y visibilidad pública",
+      "دیدگاه\u200cهای ثبت\u200cشده در پایگاه داده سایت ذخیره می\u200cشوند و نام نمایشی و متن آن\u200cها برای بازدیدکنندگان سایت قابل مشاهده است. اطلاعاتی را در دیدگاه\u200cها ننویسید که نمی\u200cخواهید عمومی شود.":"Los comentarios se guardan en la base de datos del sitio. El nombre visible y el texto pueden ser vistos por los visitantes. No publiques información que no quieras hacer pública.",
+      "۳. آمار بازدید":"3. Estadísticas de visitas",
+      "این سایت از Cloudflare Web Analytics برای بررسی آمار کلی بازدید و عملکرد سایت استفاده می\u200cکند. Cloudflare ممکن است داده\u200cهای فنی مربوط به بازدید را طبق سیاست حفظ حریم خصوصی و شرایط سرویس خود پردازش کند.":"Este sitio utiliza Cloudflare Web Analytics para revisar estadísticas generales de visitas y rendimiento. Cloudflare puede procesar datos técnicos de visitas según su política de privacidad y condiciones del servicio.",
+      "۴. کوکی\u200cها و سرویس\u200cهای دیگر":"4. Cookies y otros servicios",
+      "سایت برای نمایش و عملکرد خود از سرویس میزبانی Cloudflare و پیوندهایی به وب\u200cسایت Roblox استفاده می\u200cکند. با بازکردن وب\u200cسایت\u200cهای دیگر، سیاست حفظ حریم خصوصی همان سرویس\u200cها اعمال می\u200cشود. اگر در آینده تبلیغات یا ابزارهای شخص ثالث اضافه شوند، این سیاست باید متناسب با آن\u200cها به\u200cروزرسانی شود.":"El sitio utiliza alojamiento de Cloudflare y enlaces a Roblox. Al visitar otros sitios, se aplican sus propias políticas de privacidad. Si en el futuro se añaden anuncios o herramientas de terceros, esta política deberá actualizarse.",
+      "۵. امنیت و نگهداری اطلاعات":"5. Seguridad y almacenamiento de datos",
+      "برای محافظت از سایت، از خدمات زیرساختی ارائه\u200cدهنده میزبانی استفاده می\u200cشود. با این حال، هیچ روش انتقال یا ذخیره\u200cسازی اینترنتی را نمی\u200cتوان کاملاً بدون خطر دانست. اطلاعات ورود، رمز عبور یا اطلاعات پرداخت را در این سایت وارد نکنید.":"El sitio utiliza servicios de infraestructura de su proveedor de alojamiento. Sin embargo, ninguna transmisión o almacenamiento en Internet está completamente libre de riesgos. No introduzcas credenciales, contraseñas ni datos de pago en este sitio.",
+      "۶. درخواست درباره دیدگاه":"6. Solicitudes sobre comentarios",
+      "اگر درباره یک دیدگاه ثبت\u200cشده درخواست یا پرسشی دارید، از بخش «تماس با ما» با مسئول سایت ارتباط بگیرید. لطفاً اطلاعات حساس را از طریق دیدگاه عمومی ارسال نکنید.":"Si tienes preguntas o solicitudes sobre un comentario, contacta con el responsable mediante la sección Contacto. No envíes datos sensibles en comentarios públicos.",
+      "۷. تغییرات این سیاست":"7. Cambios en esta política",
+      "ممکن است این متن در صورت تغییر امکانات سایت یا سرویس\u200cهای مورد استفاده به\u200cروزرسانی شود. نسخه فعلی همیشه در همین صفحه منتشر خواهد شد.":"Esta política puede actualizarse si cambian las funciones o los servicios del sitio. La versión vigente se publicará en esta página.",
+      "این متن توضیح عمومی درباره عملکرد فعلی سایت است و جایگزین مشاوره حقوقی نیست.":"Este texto es una explicación general del funcionamiento actual del sitio y no constituye asesoramiento legal.",
+
+      "تماس با ما":"Contacto",
+      "برای ارتباط درباره سایت Roblox Hub می‌توانی با مسئول تماس سایت تماس بگیری.":"Para consultas sobre Roblox Hub, puedes contactar con la persona responsable del sitio.",
+      "تماس تلفنی":"Contacto telefónico",
+      "این شماره با اجازه صاحب شماره برای ارتباط عمومی درباره سایت درج شده است.":"Este número se publica con el permiso de su titular para consultas generales sobre el sitio.","ABOUT THE PLATFORM":"SOBRE LA PLATAFORMA","DISCOVER EXPERIENCES":"DESCUBRE EXPERIENCIAS",
+      "بازی‌ای با این مشخصات پیدا نشد.":"No se encontraron juegos.","هنوز دیدگاهی ثبت نشده. اولین نفر باش!":"Aún no hay comentarios. ¡Sé el primero!",
+      "جمع‌آوری و شبیه‌سازی":"Colección y simulación","نقش‌آفرینی و زندگی شهری":"Rol y vida urbana","حیوانات خانگی و نقش‌آفرینی":"Mascotas y rol","ماهیگیری و اکتشاف":"Pesca y exploración","طراحی آواتار":"Crear avatar","مد و طراحی لباس":"Moda y diseño","پارکور و مانع‌گذرانی":"Parkour y obstáculos",
+      "اکشن و ماجراجویی":"Acción y aventura","بقا و ترس":"Supervivencia y terror","اکشن":"Acción",
+      "قدرت میوه‌های جادویی را به دست بیاور، با دشمنان مبارزه کن و قوی‌ترین بازیکن شو.":"Consigue el poder de las frutas mágicas, lucha contra enemigos y conviértete en el jugador más fuerte.",
+      "در یک زندان ابدی گیر افتاده‌ای؛ به عنوان بازمانده یا قاتل بازی کن و زنده بمان.":"Estás atrapado en una prisión eterna; juega como superviviente o asesino y mantente con vida.",
+      "محبوب":"Popular","طراحی و نویسندگی:":"Diseño y redacción:","یک پروژه هواداری مستقل؛ وابسته به Roblox Corporation نیست.":"Proyecto de fans independiente; no afiliado a Roblox Corporation.",
+      '#۱ در فهرست زنده':'N.º 1 en la clasificación',
+      '#۲ در فهرست زنده':'N.º 2 en la clasificación',
+      '#۴ در فهرست زنده':'N.º 4 en la clasificación',
+      '#۱۰ در فهرست زنده':'N.º 10 en la clasificación',
+      '#۱۱ در فهرست زنده':'N.º 11 en la clasificación',
+      'تخم\u200cها را پیدا کن، حیوانات خانگی جمع کن و مجموعه\u200cات را گسترش بده.':'Encuentra huevos, colecciona mascotas y amplía tu colección.',
+      'خانه انتخاب کن، شهر را بگرد و داستان نقش\u200cآفرینی خودت را بساز.':'Elige una casa, explora la ciudad y crea tu propia historia de rol.',
+      'از حیوانات خانگی مراقبت کن، آن\u200cها را جمع\u200cآوری کن و خانه\u200cات را بساز.':'Cuida de tus mascotas, colecciónalas y construye tu casa.',
+      'ماهی\u200cهای متنوع پیدا کن، قایق\u200cسواری کن و همراه دوستانت اکتشاف کن.':'Encuentra distintos peces, navega y explora con tus amigos.',
+      'حیوانات خانگی مختلف جمع کن، تخم\u200cها را باز کن و نقشه\u200cهای تازه را کشف کن.':'Colecciona mascotas, eclosiona huevos y descubre nuevos mundos.',
+      'ترکیب\u200cهای مختلف لباس و اکسسوری را امتحان کن و ظاهر آواتارت را بساز.':'Prueba ropa y accesorios para crear el estilo de tu avatar.',
+      'لباس طراحی کن، در مسابقه\u200cهای استایل شرکت کن و به ظاهرها رأی بده.':'Diseña conjuntos, participa en concursos de estilo y vota.',
+      'از مسیرهای مانع\u200cدار بالا برو و تلاش کن به بالای برج برسی.':'Supera obstáculos e intenta llegar a lo alto de la torre.'
+    }
+  };
+
+  let language = 'fa';
+  const select = document.getElementById('languageSelect');
+  const originals = new WeakMap();
+
+  function t(value) { return (T[language] && T[language][value]) || value; }
+  window.t = t;
+
+  function applyLanguage(next) {
+    language = ['fa','en','de','fr','es'].includes(next) ? next : 'fa';
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === 'fa' ? 'rtl' : 'ltr';
+    if (select) select.value = language;
+
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    const textNodes = [];
+    while (walker.nextNode()) textNodes.push(walker.currentNode);
+    textNodes.forEach(node => {
+      if (!originals.has(node)) originals.set(node, node.nodeValue);
+      const original = originals.get(node);
+      const trimmed = original.trim();
+      if (!trimmed) return;
+      const translated = t(trimmed);
+      node.nodeValue = original.replace(trimmed, translated);
+    });
+
+    document.querySelectorAll('[placeholder]').forEach(el => {
+      if (!el.dataset.sourcePlaceholder) el.dataset.sourcePlaceholder = el.placeholder;
+      el.placeholder = t(el.dataset.sourcePlaceholder);
+    });
+    document.querySelectorAll('[aria-label]').forEach(el => {
+      if (!el.dataset.sourceAria) el.dataset.sourceAria = el.getAttribute('aria-label');
+      el.setAttribute('aria-label', t(el.dataset.sourceAria));
+    });
+    document.title = language === 'fa' ? 'Roblox Hub | دنیای روبلاکس' : 'Roblox Hub | ' + ({
+      en:'The World of Roblox', de:'Die Welt von Roblox', fr:'Le monde de Roblox', es:'El mundo de Roblox'
+    }[language]);
+    try { localStorage.setItem('robloxHubLanguage', language); } catch (_) {}
+    if (typeof window.renderGames === 'function') window.renderGames();
+  }
+
+  let initial = 'fa';
+  try {
+    const saved = localStorage.getItem('robloxHubLanguage');
+    const browser = (navigator.languages && navigator.languages[0] || navigator.language || 'fa').toLowerCase().split('-')[0];
+    if (['fa','en','de','fr','es'].includes(saved)) initial = saved;
+    else if (['fa','en','de','fr','es'].includes(browser)) initial = browser;
+  } catch (_) {}
+  if (select) select.addEventListener('change', e => applyLanguage(e.target.value));
+  applyLanguage(initial);
+})();
+</script>
+
+  <script>
+    const games = [
+      {name:'Steal An Egg', rank:'#۱ در فهرست زنده', category:'collect', genre:'جمع‌آوری و شبیه‌سازی', img:'images/games/steal-an-egg.jpg', studio:'Arctic Byte Studios', desc:'تخم‌ها را پیدا کن، حیوانات خانگی جمع کن و مجموعه‌ات را گسترش بده.', url:'https://www.roblox.com/games/140065639004110/Steal-An-Egg', c1:'#394b78', c2:'#8c5bb7'},
+      {name:'Brookhaven RP', rank:'#۲ در فهرست زنده', category:'roleplay', genre:'نقش‌آفرینی و زندگی شهری', img:'images/games/brookhaven.webp', studio:'Brookhaven by Voldex', desc:'خانه انتخاب کن، شهر را بگرد و داستان نقش‌آفرینی خودت را بساز.', url:'https://www.roblox.com/games/4924922222/Brookhaven-RP', c1:'#315a71', c2:'#3c9b9b'},
+      {name:'Adopt Me!', rank:'#۴ در فهرست زنده', category:'collect', genre:'حیوانات خانگی و نقش‌آفرینی', img:'images/games/adopt-me.jpg', studio:'Uplift Games', desc:'از حیوانات خانگی مراقبت کن، آن‌ها را جمع‌آوری کن و خانه‌ات را بساز.', url:'https://www.roblox.com/games/920587237/Adopt-Me', c1:'#76528e', c2:'#d27ca8'},
+      {name:'Blox Fruits', rank:'محبوب', category:'action', genre:'اکشن و ماجراجویی', img:'images/games/blox-fruits.webp', studio:'Gamer Robot Inc', desc:'قدرت میوه‌های جادویی را به دست بیاور، با دشمنان مبارزه کن و قوی‌ترین بازیکن شو.', url:'https://www.roblox.com/games/2753915549/Blox-Fruits', c1:'#1a5c3a', c2:'#f0a500'},
+      {name:'Forsaken', rank:'محبوب', category:'action', genre:'بقا و ترس', img:'images/games/forsaken.jpg', studio:'Forsaken Dev Team', desc:'در یک زندان ابدی گیر افتاده‌ای؛ به عنوان بازمانده یا قاتل بازی کن و زنده بمان.', url:'https://www.roblox.com/games/18687417158/Forsaken', c1:'#4a1a1a', c2:'#c41e3a'},
+      {name:'Fish It!', rank:'#۱۰ در فهرست زنده', category:'chill', genre:'ماهیگیری و اکتشاف', img:'images/games/fish-it.jpg', studio:'Fish Atelier', desc:'ماهی‌های متنوع پیدا کن، قایق‌سواری کن و همراه دوستانت اکتشاف کن.', url:'https://www.roblox.com/games/121864768012064/Fish-It', c1:'#17617c', c2:'#44b6c4'},
+      {name:'Pet Simulator 99', rank:'#۱۱ در فهرست زنده', category:'collect', genre:'جمع‌آوری و شبیه‌سازی', img:'images/games/pet-simulator-99.jpg', studio:'BIG Games Pets', desc:'حیوانات خانگی مختلف جمع کن، تخم‌ها را باز کن و نقشه‌های تازه را کشف کن.', url:'https://www.roblox.com/games/8737899170/Pet-Simulator-99', c1:'#6b4c95', c2:'#d36e9f'},
+      {name:'Catalog Avatar Creator', rank:'محبوب', category:'style', genre:'طراحی آواتار', img:'images/games/catalog-avatar-creator.jpg', studio:'Catalog Avatar Game', desc:'ترکیب‌های مختلف لباس و اکسسوری را امتحان کن و ظاهر آواتارت را بساز.', url:'https://www.roblox.com/games/15149417653/Catalog-Avatar-Creator', c1:'#4c4a8d', c2:'#a36bd1'},
+      {name:'Dress To Impress', rank:'محبوب', category:'style', genre:'مد و طراحی لباس', img:'images/games/dress-to-impress.jpg', studio:'Dress To Impress Group', desc:'لباس طراحی کن، در مسابقه‌های استایل شرکت کن و به ظاهرها رأی بده.', url:'https://www.roblox.com/games/15101393044/Dress-To-Impress', c1:'#a34f88', c2:'#e99ab8'},
+      {name:'Tower of Hell', rank:'محبوب', category:'obby', genre:'پارکور و مانع‌گذرانی', img:'images/games/tower-of-hell.jpg', studio:'YXceptional Studios', desc:'از مسیرهای مانع‌دار بالا برو و تلاش کن به بالای برج برسی.', url:'https://www.roblox.com/games/1962086868/Tower-of-Hell', c1:'#7a4d48', c2:'#da8958'}
+    ];
+
+    const grid = document.getElementById('gamesGrid');
+    const searchInput = document.getElementById('searchInput');
+    let activeFilter = 'all';
+    let gameStats = {}; // { gameName: { avg, count } }
+
+    function starsHtml(avg){
+      const full = Math.round(avg || 0);
+      let s = '';
+      for(let i=1;i<=5;i++) s += `<span class="${i<=full?'':'dim'}">★</span>`;
+      return s;
+    }
+
+    function renderGames(){
+      const query = searchInput.value.trim().toLowerCase();
+      const filtered = games.filter(g => (activeFilter === 'all' || g.category === activeFilter) && (g.name.toLowerCase().includes(query) || g.genre.toLowerCase().includes(query) || g.studio.toLowerCase().includes(query)));
+      grid.replaceChildren();
+      if(!filtered.length){const empty=document.createElement('div');empty.className='empty';empty.textContent=t('بازی‌ای با این مشخصات پیدا نشد.');grid.appendChild(empty);return;}
+      filtered.forEach(g=>{
+        const card=document.createElement('article');card.className='game-card';
+        const top=document.createElement('div');top.className='card-top';
+        const rank=document.createElement('span');rank.className='rank'+(g.rank==='محبوب'?' popular':'');rank.textContent=t(g.rank);
+        const label=document.createElement('span');label.className='genre';label.textContent='ROBLOX';top.append(rank,label);
+        const icon=document.createElement('div');icon.className='game-icon';icon.style.setProperty('--tone1',g.c1);icon.style.setProperty('--tone2',g.c2);
+        if(g.img){const img=document.createElement('img');img.src=g.img;img.alt=g.name;img.loading='lazy';icon.appendChild(img);}
+        else{icon.textContent=g.icon||'🎮';}
+        const title=document.createElement('h3');title.textContent=g.name;
+        const genre=document.createElement('div');genre.className='genre';genre.textContent=t(g.genre);
+        const desc=document.createElement('p');desc.textContent=t(g.desc);
+
+        const stats = gameStats[g.name] || { avg: 0, count: 0 };
+        const ratingRow = document.createElement('div');ratingRow.className='rating-row';
+        const stars = document.createElement('div');stars.className='stars';stars.innerHTML = starsHtml(stats.avg);
+        const meta = document.createElement('span');meta.className='rating-meta';
+        meta.textContent = stats.count ? (stats.avg.toFixed(1) + ' · ' + stats.count + ' رأی') : 'بدون رأی';
+        ratingRow.append(stars, meta);
+
+        const bottom=document.createElement('div');bottom.className='card-bottom';
+        const studio=document.createElement('span');studio.className='studio';studio.textContent=g.studio;
+        const actions=document.createElement('div');actions.style.cssText='display:flex;gap:6px;align-items:center';
+        const reviewBtn=document.createElement('button');reviewBtn.className='review-btn';reviewBtn.type='button';reviewBtn.textContent='نظر بده';
+        reviewBtn.addEventListener('click',()=>openReview(g.name));
+        const link=document.createElement('a');link.className='play';link.href=g.url;link.target='_blank';link.rel='noopener';link.textContent=t('صفحه بازی ↗');
+        actions.append(reviewBtn,link);
+        bottom.append(studio,actions);
+        card.append(top,icon,title,genre,desc,ratingRow,bottom);grid.appendChild(card);
+      });
+    }
+    window.renderGames = renderGames;
+    searchInput.addEventListener('input',renderGames);
+    document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
+      document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+      button.classList.add('active');activeFilter=button.dataset.filter;renderGames();
+    }));
+
+    async function loadGameStats(){
+      try{
+        const res = await fetch('/api/reviews/stats',{cache:'no-store'});
+        const data = await res.json();
+        if(res.ok && data.stats) gameStats = data.stats;
+      }catch(_){}
+      renderGames();
+    }
+    loadGameStats();
+
+    const commentsList=document.getElementById('commentsList');
+    const countLabel=document.getElementById('commentCount');
+    const commentForm=document.getElementById('commentForm');
+    const submitButton=commentForm.querySelector('button[type="submit"]');
+    let comments=[];
+
+    function faDigits(value){return String(value).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[Number(d)]);}
+    function renderComments(){
+      commentsList.replaceChildren();
+      countLabel.textContent='('+faDigits(comments.length)+')';
+      if(!comments.length){
+        const p=document.createElement('p');p.className='no-comments';
+        p.textContent='هنوز دیدگاهی ثبت نشده. اولین نفر باش!';
+        commentsList.appendChild(p);return;
+      }
+      comments.forEach(item=>{
+        const wrapper=document.createElement('article');wrapper.className='comment-item';
+        const meta=document.createElement('div');meta.className='comment-meta';
+        const name=document.createElement('strong');name.textContent=item.name;
+        const date=document.createElement('time');date.textContent=item.date;
+        const message=document.createElement('div');message.className='comment-message';message.textContent=item.text;
+        meta.append(name,date);wrapper.append(meta,message);commentsList.appendChild(wrapper);
+      });
+    }
+
+    async function loadComments(){
+      commentsList.textContent=t('در حال دریافت دیدگاه‌ها...');
+      try{
+        const response=await fetch('/api/comments',{cache:'no-store'});
+        const data=await response.json();
+        if(!response.ok)throw new Error(data.error||'دریافت دیدگاه‌ها ناموفق بود.');
+        comments=Array.isArray(data.comments)?data.comments:[];
+        renderComments();
+      }catch(error){
+        commentsList.textContent='دریافت دیدگاه‌ها ممکن نشد. لطفاً صفحه را تازه‌سازی کن.';
+        console.error(error);
+      }
+    }
+
+    commentForm.addEventListener('submit',async event=>{
+      event.preventDefault();
+      const name=document.getElementById('commentName').value.trim();
+      const text=document.getElementById('commentText').value.trim();
+      if(!name||!text)return;
+      submitButton.disabled=true;submitButton.textContent=t('در حال ثبت...');
+      try{
+        const response=await fetch('/api/comments',{
+          method:'POST',headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({name,text})
+        });
+        const data=await response.json();
+        if(!response.ok)throw new Error(data.error||'ثبت دیدگاه انجام نشد.');
+        commentForm.reset();
+        await loadComments();
+      }catch(error){
+        alert(error.message||'ارتباط با سرور برقرار نشد. دوباره تلاش کن.');
+      }finally{
+        submitButton.disabled=false;submitButton.textContent=t('ثبت دیدگاه');
+      }
+    });
+
+    loadComments();
+
+    /* ===== Game Reviews / Ratings ===== */
+    const reviewOverlay = document.getElementById('reviewOverlay');
+    const reviewGameName = document.getElementById('reviewGameName');
+    const reviewForm = document.getElementById('reviewForm');
+    const reviewList = document.getElementById('reviewList');
+    const reviewCount = document.getElementById('reviewCount');
+    const reviewSubmit = document.getElementById('reviewSubmit');
+    const starPick = document.getElementById('starPick');
+    let currentReviewGame = null;
+    let selectedRating = 0;
+
+    function setStarUI(v){
+      selectedRating = v;
+      starPick.querySelectorAll('button').forEach(b=>{
+        b.classList.toggle('active', Number(b.dataset.v) <= v);
+      });
+    }
+    starPick.querySelectorAll('button').forEach(b=>{
+      b.addEventListener('click',()=>setStarUI(Number(b.dataset.v)));
+    });
+
+    function faDigitsLocal(value){return String(value).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[Number(d)]);}
+
+    async function openReview(gameName){
+      currentReviewGame = gameName;
+      reviewGameName.textContent = gameName;
+      setStarUI(0);
+      reviewForm.reset();
+      reviewList.innerHTML = '<p class="review-empty">در حال بارگذاری...</p>';
+      reviewCount.textContent = '(۰)';
+      reviewOverlay.classList.add('open');
+      reviewOverlay.setAttribute('aria-hidden','false');
+      try{
+        const res = await fetch('/api/reviews?game='+encodeURIComponent(gameName),{cache:'no-store'});
+        const data = await res.json();
+        if(!res.ok) throw new Error(data.error||'خطا');
+        const items = Array.isArray(data.reviews)?data.reviews:[];
+        reviewCount.textContent = '('+faDigitsLocal(items.length)+')';
+        if(!items.length){
+          reviewList.innerHTML = '<p class="review-empty">هنوز نظری ثبت نشده. اولین نفر باش!</p>';
+        } else {
+          reviewList.replaceChildren();
+          items.forEach(r=>{
+            const el = document.createElement('article');
+            el.className = 'review-item';
+            const meta = document.createElement('div');
+            meta.className = 'review-item-meta';
+            const left = document.createElement('strong');
+            left.textContent = r.name || 'کاربر';
+            const right = document.createElement('span');
+            right.innerHTML = '<span class="review-item-stars">'+'★'.repeat(r.rating||0)+'</span> · '+(r.date||'');
+            meta.append(left, right);
+            const msg = document.createElement('div');
+            msg.className = 'comment-message';
+            msg.textContent = r.text || '';
+            el.append(meta, msg);
+            reviewList.appendChild(el);
+          });
+        }
+      }catch(e){
+        reviewList.innerHTML = '<p class="review-empty">دریافت نظرات ممکن نشد.</p>';
+      }
+    }
+
+    function closeReview(){
+      reviewOverlay.classList.remove('open');
+      reviewOverlay.setAttribute('aria-hidden','true');
+      currentReviewGame = null;
+    }
+    document.getElementById('reviewClose').addEventListener('click', closeReview);
+    reviewOverlay.addEventListener('click', e=>{ if(e.target===reviewOverlay) closeReview(); });
+
+    reviewForm.addEventListener('submit', async e=>{
+      e.preventDefault();
+      if(!currentReviewGame) return;
+      if(!selectedRating){ alert('لطفاً امتیاز (ستاره) را انتخاب کن.'); return; }
+      const name = document.getElementById('reviewName').value.trim();
+      const text = document.getElementById('reviewText').value.trim();
+      if(!name||!text) return;
+      reviewSubmit.disabled = true;
+      reviewSubmit.textContent = 'در حال ثبت...';
+      try{
+        const res = await fetch('/api/reviews',{
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({ game: currentReviewGame, name, text, rating: selectedRating })
+        });
+        const data = await res.json();
+        if(!res.ok) throw new Error(data.error||'ثبت انجام نشد');
+        reviewForm.reset();
+        setStarUI(0);
+        await openReview(currentReviewGame);
+        await loadGameStats();
+      }catch(err){
+        alert(err.message||'ارتباط با سرور برقرار نشد.');
+      }finally{
+        reviewSubmit.disabled = false;
+        reviewSubmit.textContent = 'ثبت نظر';
+      }
+    });
+
+    /* ===== News / Newspaper ===== */
+    const newsFeaturedTitle = document.getElementById('newsFeaturedTitle');
+    const newsFeaturedBody = document.getElementById('newsFeaturedBody');
+    const newsFeaturedMeta = document.getElementById('newsFeaturedMeta');
+    const newsSide = document.getElementById('newsSide');
+    const newsList = document.getElementById('newsList');
+    const newsForm = document.getElementById('newsForm');
+    const newsSubmit = document.getElementById('newsSubmit');
+    const newsBannerImg = document.getElementById('newsBannerImg');
+    const newsSquares = document.getElementById('newsSquares');
+    const newsOverlay = document.getElementById('newsOverlay');
+    const newsAddBtn = document.getElementById('newsAddBtn');
+    const newsClose = document.getElementById('newsClose');
+    let newsItemsCache = [];
+    let newsImageData = '';
+    const newsImageFile = document.getElementById('newsImageFile');
+    const newsImagePaste = document.getElementById('newsImagePaste');
+    const newsImagePreview = document.getElementById('newsImagePreview');
+    function setNewsImage(file){
+      if(!file || !file.type || !file.type.startsWith('image/')) return;
+      if(file.size > 2 * 1024 * 1024){ alert('حجم عکس باید کمتر از ۲ مگابایت باشد.'); return; }
+      const reader = new FileReader();
+      reader.onload = () => { newsImageData = String(reader.result || ''); newsImagePreview.src = newsImageData; newsImagePreview.hidden = false; };
+      reader.readAsDataURL(file);
+    }
+    if(newsImageFile) newsImageFile.addEventListener('change', e => setNewsImage(e.target.files[0]));
+    if(newsImagePaste) newsImagePaste.addEventListener('click', () => newsImagePaste.focus());
+    if(newsImagePaste) newsImagePaste.addEventListener('paste', e => {
+      const items = Array.from(e.clipboardData?.items || []);
+      const imageItem = items.find(item => item.type.startsWith('image/'));
+      if(imageItem){ e.preventDefault(); setNewsImage(imageItem.getAsFile()); }
+      else alert('محتوای کپی‌شده عکس نیست. خود تصویر را Copy کن، نه نام فایل را.');
+    });
+    document.addEventListener('paste', e => {
+      if(!newsOverlay.classList.contains('open')) return;
+      const items = Array.from(e.clipboardData?.items || []);
+      const imageItem = items.find(item => item.type.startsWith('image/'));
+      if(imageItem && (document.activeElement === newsImagePaste || document.activeElement === newsImageFile)){
+        e.preventDefault(); setNewsImage(imageItem.getAsFile());
+      }
+    });
+
+    function openNewsModal(){
+      newsOverlay.classList.add('open');
+      newsOverlay.setAttribute('aria-hidden','false');
+    }
+    function closeNewsModal(){
+      newsOverlay.classList.remove('open');
+      newsOverlay.setAttribute('aria-hidden','true');
+    }
+    if(newsAddBtn) newsAddBtn.addEventListener('click', openNewsModal);
+    if(newsClose) newsClose.addEventListener('click', closeNewsModal);
+    if(newsOverlay) newsOverlay.addEventListener('click', e=>{ if(e.target===newsOverlay) closeNewsModal(); });
+
+    function showNewsOnBanner(item){
+      if(!item){
+        newsFeaturedTitle.textContent = 'هنوز خبری ثبت نشده';
+        newsFeaturedBody.textContent = 'روی مربع «ثبت خبر» بزن و اولین خبر را منتشر کن.';
+        newsFeaturedMeta.textContent = '';
+        if(newsBannerImg){ newsBannerImg.hidden = true; newsBannerImg.removeAttribute('src'); }
+        return;
+      }
+      newsFeaturedTitle.textContent = item.title;
+      newsFeaturedBody.textContent = item.body;
+      newsFeaturedMeta.textContent = (item.date || '') + (item.author ? ' · ' + item.author : '');
+      if(newsBannerImg){
+        if(item.image){ newsBannerImg.src = item.image; newsBannerImg.hidden = false; }
+        else { newsBannerImg.hidden = true; newsBannerImg.removeAttribute('src'); }
+      }
+    }
+
+    function renderNews(items){
+      newsItemsCache = items || [];
+      const addBtn = newsAddBtn;
+      newsSquares.replaceChildren();
+      if(addBtn) newsSquares.appendChild(addBtn);
+
+      if(!newsItemsCache.length){
+        showNewsOnBanner(null);
+        return;
+      }
+
+      showNewsOnBanner(newsItemsCache[0]);
+
+      newsItemsCache.slice(0, 8).forEach((n, idx)=>{
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'news-sq';
+        btn.title = n.title;
+        if(n.image){
+          const img = document.createElement('img');
+          img.src = n.image;
+          img.alt = '';
+          btn.appendChild(img);
+        }
+        const span = document.createElement('span');
+        span.textContent = n.title;
+        btn.appendChild(span);
+        btn.addEventListener('click', ()=> showNewsOnBanner(n));
+        newsSquares.appendChild(btn);
+      });
+    }
+
+    async function loadNews(){
+      try{
+        const res = await fetch('/api/news', { cache: 'no-store' });
+        const data = await res.json();
+        if(!res.ok) throw new Error();
+        renderNews(Array.isArray(data.news) ? data.news : []);
+      }catch(_){
+        newsFeaturedTitle.textContent = 'خطا در دریافت اخبار';
+        newsFeaturedBody.textContent = 'بعداً دوباره تلاش کن.';
+      }
+    }
+
+    newsForm.addEventListener('submit', async e=>{
+      e.preventDefault();
+      const title = document.getElementById('newsTitle').value.trim();
+      const body = document.getElementById('newsBody').value.trim();
+      const image = newsImageData;
+      const code = document.getElementById('newsCode').value.trim();
+      if(!title || !body || !code) return;
+      newsSubmit.disabled = true;
+      newsSubmit.textContent = 'در حال انتشار...';
+      try{
+        const res = await fetch('/api/news', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ title, body, image, code })
+        });
+        const data = await res.json();
+        if(!res.ok) throw new Error(data.error || 'انتشار انجام نشد');
+        newsForm.reset();
+        newsImageData = '';
+        newsImagePreview.hidden = true; newsImagePreview.removeAttribute('src');
+        closeNewsModal();
+        await loadNews();
+        alert('خبر منتشر شد و بالای صفحه قرار گرفت.');
+      }catch(err){
+        alert(err.message || 'خطا در انتشار خبر');
+      }finally{
+        newsSubmit.disabled = false;
+        newsSubmit.textContent = 'انتشار خبر';
+      }
+    });
+
+    loadNews();
+
+    /* ===== Mini Games ===== */
+    const overlay = document.getElementById('miniOverlay');
+    const canvas = document.getElementById('miniCanvas');
+    const ctx = canvas.getContext('2d');
+    const miniTitle = document.getElementById('miniTitle');
+    const miniDesc = document.getElementById('miniDesc');
+    const miniScoreEl = document.getElementById('miniScore');
+    const miniBestEl = document.getElementById('miniBest');
+    const miniStartBtn = document.getElementById('miniStart');
+    const miniRestartBtn = document.getElementById('miniRestart');
+    const miniCloseBtn = document.getElementById('miniClose');
+
+    let currentGame = null;
+    let gameLoop = null;
+    let score = 0;
+    let running = false;
+
+    const gameMeta = {
+      eggs: { title: 'Egg Catcher', desc: 'تخم‌های در حال سقوط را با کلیک یا لمس بگیر. هر تخم = ۱ امتیاز!' },
+      reaction: { title: 'Reaction', desc: 'صبر کن تا صفحه سبز شود، بعد خیلی سریع کلیک کن. واکنش سریع‌تر = امتیاز بیشتر.' },
+      memory: { title: 'Memory Match', desc: 'کارت‌ها را برگردان و جفت‌های شبیه را پیدا کن. هرچه سریع‌تر، بهتر!' }
+    };
+
+    function getBest(key) {
+      try { return Number(localStorage.getItem('miniBest_' + key) || 0); } catch (_) { return 0; }
+    }
+    function setBest(key, val) {
+      try { localStorage.setItem('miniBest_' + key, String(val)); } catch (_) {}
+    }
+    function updateScoreUI() {
+      miniScoreEl.textContent = score;
+      if (currentGame) miniBestEl.textContent = getBest(currentGame);
+    }
+    function stopLoop() {
+      if (gameLoop) { cancelAnimationFrame(gameLoop); gameLoop = null; }
+      running = false;
+    }
+    function openGame(id) {
+      currentGame = id;
+      score = 0;
+      stopLoop();
+      miniTitle.textContent = gameMeta[id].title;
+      miniDesc.textContent = gameMeta[id].desc;
+      updateScoreUI();
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      drawIdle();
+      overlay.classList.add('open');
+      overlay.setAttribute('aria-hidden', 'false');
+    }
+    function closeGame() {
+      stopLoop();
+      overlay.classList.remove('open');
+      overlay.setAttribute('aria-hidden', 'true');
+      currentGame = null;
+    }
+    function drawIdle() {
+      ctx.fillStyle = '#0a0c18';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#a9adc8';
+      ctx.font = '16px Vazirmatn, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('برای شروع روی دکمه «شروع» بزن', canvas.width / 2, canvas.height / 2);
+    }
+
+    /* --- Egg Catcher --- */
+    let eggs = [], basket = { x: 190, w: 70, h: 18 };
+    function startEggs() {
+      eggs = [];
+      score = 0;
+      running = true;
+      updateScoreUI();
+      const spawn = () => {
+        if (!running || currentGame !== 'eggs') return;
+        eggs.push({ x: 30 + Math.random() * 320, y: -20, r: 14, speed: 2.2 + Math.random() * 2.5 });
+        setTimeout(spawn, 700 + Math.random() * 600);
+      };
+      spawn();
+      const loop = () => {
+        if (!running || currentGame !== 'eggs') return;
+        ctx.fillStyle = '#0a0c18';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        // ground
+        ctx.fillStyle = '#1b1f38';
+        ctx.fillRect(0, canvas.height - 30, canvas.width, 30);
+        // basket
+        ctx.fillStyle = '#8b6cff';
+        ctx.fillRect(basket.x - basket.w / 2, canvas.height - 42, basket.w, basket.h);
+        ctx.fillStyle = '#c2a8ff';
+        ctx.fillRect(basket.x - basket.w / 2 + 6, canvas.height - 48, basket.w - 12, 8);
+        eggs = eggs.filter(e => {
+          e.y += e.speed;
+          // draw egg
+          ctx.beginPath();
+          ctx.ellipse(e.x, e.y, e.r * 0.75, e.r, 0, 0, Math.PI * 2);
+          ctx.fillStyle = '#f7f0e0';
+          ctx.fill();
+          ctx.strokeStyle = '#e0d4b8';
+          ctx.stroke();
+          // catch?
+          if (e.y + e.r > canvas.height - 48 && Math.abs(e.x - basket.x) < basket.w / 2 + 8) {
+            score++;
+            updateScoreUI();
+            if (score > getBest('eggs')) setBest('eggs', score);
+            return false;
+          }
+          if (e.y > canvas.height + 20) return false;
+          return true;
+        });
+        gameLoop = requestAnimationFrame(loop);
+      };
+      loop();
+    }
+    function moveBasket(clientX) {
+      const rect = canvas.getBoundingClientRect();
+      const scale = canvas.width / rect.width;
+      basket.x = Math.max(35, Math.min(345, (clientX - rect.left) * scale));
+    }
+
+    /* --- Reaction --- */
+    let reactionState = 'wait'; // wait | ready | done
+    let reactionStart = 0;
+    function startReaction() {
+      score = 0;
+      running = true;
+      reactionState = 'wait';
+      updateScoreUI();
+      ctx.fillStyle = '#c41e3a';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#fff';
+      ctx.font = 'bold 22px Vazirmatn, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('صبر کن...', canvas.width / 2, canvas.height / 2);
+      const delay = 1500 + Math.random() * 2500;
+      setTimeout(() => {
+        if (!running || currentGame !== 'reaction') return;
+        reactionState = 'ready';
+        reactionStart = performance.now();
+        ctx.fillStyle = '#73f0bd';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = '#0b0d1b';
+        ctx.fillText('کلیک کن!', canvas.width / 2, canvas.height / 2);
+      }, delay);
+    }
+    function onReactionClick() {
+      if (currentGame !== 'reaction' || !running) return;
+      if (reactionState === 'wait') {
+        ctx.fillStyle = '#0a0c18';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = '#ff9bd6';
+        ctx.font = '18px Vazirmatn, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('زود کلیک کردی! دوباره شروع کن', canvas.width / 2, canvas.height / 2);
+        running = false;
+        return;
+      }
+      if (reactionState === 'ready') {
+        const ms = Math.round(performance.now() - reactionStart);
+        score = Math.max(0, 1000 - ms);
+        updateScoreUI();
+        if (score > getBest('reaction')) setBest('reaction', score);
+        reactionState = 'done';
+        running = false;
+        ctx.fillStyle = '#0a0c18';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = '#54e5ff';
+        ctx.font = 'bold 28px Vazirmatn, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(ms + ' ms', canvas.width / 2, canvas.height / 2 - 12);
+        ctx.font = '16px Vazirmatn, sans-serif';
+        ctx.fillStyle = '#a9adc8';
+        ctx.fillText('امتیاز: ' + score, canvas.width / 2, canvas.height / 2 + 22);
+      }
+    }
+
+    /* --- Memory Match --- */
+    const icons = ['🐶', '🐱', '🐣', '🐸', '🦊', '🐼'];
+    let cards = [], flipped = [], matched = 0, lock = false;
+    function startMemory() {
+      const pairs = icons.slice(0, 6);
+      cards = [...pairs, ...pairs].sort(() => Math.random() - 0.5).map((icon, i) => ({
+        id: i, icon, open: false, done: false
+      }));
+      flipped = [];
+      matched = 0;
+      score = 0;
+      lock = false;
+      running = true;
+      updateScoreUI();
+      drawMemory();
+    }
+    function drawMemory() {
+      ctx.fillStyle = '#0a0c18';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      const cols = 4, rows = 3;
+      const gap = 10;
+      const cw = (canvas.width - gap * (cols + 1)) / cols;
+      const ch = (canvas.height - gap * (rows + 1)) / rows;
+      cards.forEach((c, i) => {
+        const col = i % cols, row = Math.floor(i / cols);
+        const x = gap + col * (cw + gap);
+        const y = gap + row * (ch + gap);
+        c._x = x; c._y = y; c._w = cw; c._h = ch;
+        if (c.done || c.open) {
+          ctx.fillStyle = '#1b1f38';
+          ctx.strokeStyle = '#8b6cff';
+        } else {
+          ctx.fillStyle = '#2a2250';
+          ctx.strokeStyle = '#ffffff22';
+        }
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.roundRect(x, y, cw, ch, 12);
+        ctx.fill();
+        ctx.stroke();
+        if (c.done || c.open) {
+          ctx.font = Math.floor(cw * 0.45) + 'px serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(c.icon, x + cw / 2, y + ch / 2 + 2);
+        }
+      });
+    }
+    function onMemoryClick(clientX, clientY) {
+      if (!running || currentGame !== 'memory' || lock) return;
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const scaleY = canvas.height / rect.height;
+      const mx = (clientX - rect.left) * scaleX;
+      const my = (clientY - rect.top) * scaleY;
+      const card = cards.find(c => !c.done && !c.open && mx >= c._x && mx <= c._x + c._w && my >= c._y && my <= c._y + c._h);
+      if (!card) return;
+      card.open = true;
+      flipped.push(card);
+      drawMemory();
+      if (flipped.length === 2) {
+        lock = true;
+        const [a, b] = flipped;
+        if (a.icon === b.icon) {
+          a.done = b.done = true;
+          matched += 2;
+          score += 10;
+          updateScoreUI();
+          if (score > getBest('memory')) setBest('memory', score);
+          flipped = [];
+          lock = false;
+          drawMemory();
+          if (matched === cards.length) {
+            running = false;
+            setTimeout(() => {
+              ctx.fillStyle = 'rgba(10,12,24,.75)';
+              ctx.fillRect(0, 0, canvas.width, canvas.height);
+              ctx.fillStyle = '#73f0bd';
+              ctx.font = 'bold 24px Vazirmatn, sans-serif';
+              ctx.textAlign = 'center';
+              ctx.fillText('آفرین! تموم شد 🎉', canvas.width / 2, canvas.height / 2);
+            }, 200);
+          }
+        } else {
+          setTimeout(() => {
+            a.open = b.open = false;
+            flipped = [];
+            lock = false;
+            drawMemory();
+          }, 650);
+        }
+      }
+    }
+
+    // Events
+    document.querySelectorAll('.mini-card').forEach(btn => {
+      btn.addEventListener('click', () => openGame(btn.dataset.game));
+    });
+    miniCloseBtn.addEventListener('click', closeGame);
+    overlay.addEventListener('click', e => { if (e.target === overlay) closeGame(); });
+    miniStartBtn.addEventListener('click', () => {
+      stopLoop();
+      score = 0;
+      updateScoreUI();
+      if (currentGame === 'eggs') startEggs();
+      else if (currentGame === 'reaction') startReaction();
+      else if (currentGame === 'memory') startMemory();
+    });
+    miniRestartBtn.addEventListener('click', () => miniStartBtn.click());
+
+    canvas.addEventListener('pointermove', e => {
+      if (currentGame === 'eggs' && running) moveBasket(e.clientX);
+    });
+    canvas.addEventListener('pointerdown', e => {
+      if (currentGame === 'eggs' && running) moveBasket(e.clientX);
+      else if (currentGame === 'reaction') onReactionClick();
+      else if (currentGame === 'memory') onMemoryClick(e.clientX, e.clientY);
+    });
+  </script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "11173df1e9f74f6f9b1289f91c1ba380"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
