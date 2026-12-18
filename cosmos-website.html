@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COSMOS | جهان ناشناخته</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#070b20;color:white;overflow-x:hidden}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#101630;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;color:#8b9cff;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:35px 20px;background:radial-gradient(circle at 50% 40%,#293b81,#070b20 65%)}
+.hero h1{font-size:clamp(35px,7vw,65px);margin:10px}
+.hero p{color:#c1c9e8;line-height:2}
+button{background:#7185ff;color:white;border:0;padding:14px 28px;border-radius:12px;cursor:pointer;font-size:16px;margin-top:20px}
+button:hover{background:#5268e8}
+section{padding:65px 8%;text-align:center}
+h2{color:#9aaaff;font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
+.card{background:#151e40;border:1px solid #293866;border-radius:18px;padding:25px;transition:.3s}
+.card:hover{transform:translateY(-8px);background:#202d59}
+.emoji{font-size:45px}
+.card p{color:#c0c8e5;line-height:2}
+.fact{background:#111a38;border-radius:20px;padding:30px;margin:20px auto;max-width:700px;line-height:2}
+footer{text-align:center;padding:30px;background:#101630;color:#aab5dd}
+@media(max-width:600px){header{justify-content:center}nav a{margin:0 7px}.hero{min-height:70vh}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">COSMOS ✦</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#planets">سیاره‌ها</a>
+  <a href="#facts">حقایق</a>
+ </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <div style="font-size:65px" aria-hidden="true">🌌</div>
+ <h1>به دنیای بی‌نهایت خوش آمدی</h1>
+ <p>جایی که ستاره‌ها متولد می‌شوند،<br>سیاره‌ها می‌چرخند و رازهای جهان پنهان هستند.</p>
+ <button onclick="document.getElementById('planets').scrollIntoView({behavior:'smooth'})">شروع ماجراجویی 🚀</button>
+</div>
+
+<section id="planets">
+ <h2>سیاره‌های شگفت‌انگیز</h2>
+ <p>با همسایه‌های کیهانی زمین آشنا شو!</p>
+ <div class="cards">
+  <article class="card"><div class="emoji">🔴</div><h3>مریخ</h3><p>سیاره سرخ‌رنگ منظومه شمسی که دانشمندان به دنبال نشانه‌های حیات گذشته در آن هستند.</p></article>
+  <article class="card"><div class="emoji">🪐</div><h3>زحل</h3><p>غول گازی مشهوری که حلقه‌های زیبا و گسترده‌ای اطراف خود دارد.</p></article>
+  <article class="card"><div class="emoji">🔵</div><h3>نپتون</h3><p>سیاره‌ای دوردست و سرد با بادهای بسیار قدرتمند.</p></article>
+  <article class="card"><div class="emoji">🌍</div><h3>زمین</h3><p>خانه ما؛ سیاره‌ای شگفت‌انگیز با آب مایع و تنوع گسترده حیات.</p></article>
+ </div>
+</section>
+
+<section id="facts">
+ <h2>آیا می‌دانستی؟</h2>
+ <div class="fact">
+  <div style="font-size:45px" aria-hidden="true">✨</div>
+  <p id="factText">جهان پر از میلیاردها کهکشان است!</p>
+  <button onclick="newFact()">یک حقیقت جدید بگو</button>
+ </div>
+</section>
+</main>
+<footer>COSMOS © 2026 | سفری به دنیای ناشناخته‌ها</footer>
+<script>
+const facts=[
+ "نور خورشید حدود ۸ دقیقه و ۲۰ ثانیه طول می‌کشد تا به زمین برسد.",
+ "مشتری بزرگ‌ترین سیاره منظومه شمسی است.",
+ "ماه تنها قمر طبیعی زمین است.",
+ "کهکشان راه شیری خانه منظومه شمسی ماست.",
+ "زهره گرم‌ترین سیاره منظومه شمسی است."
+];
+function newFact(){
+ const random=Math.floor(Math.random()*facts.length);
+ document.getElementById("factText").innerText=facts[random];
+}
+</script>
+</body>
+</html>
